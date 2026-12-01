@@ -1,0 +1,139 @@
+{
+ "paper": {
+  "title": "Interactive Clarification for Cloud Infrastructure-as-Code Synthesis",
+  "version": "arXiv 2604.02382v2 (2026-08-29)",
+  "url": "https://arxiv.org/abs/2604.02382v2",
+  "pdf_sha256": "2c4ca7f8d66ed6b24a6ce328b9094de6e4fb18749b4dd72c39e886820beed33e"
+ },
+ "pages_total": 23,
+ "pages_read": 23,
+ "figures_total": 4,
+ "figures_inspected": [
+  "Figure 1, page 2, viewed as an image",
+  "Figure 2, page 3, viewed as an image",
+  "Figure 3, page 8, viewed as an image (values read approximately)",
+  "Figure 4, page 8, viewed as an image (values read approximately)"
+ ],
+ "tables_inspected_as_images": [
+  "Table 1, page 5",
+  "Tables 4, 5, 6 and 7, page 9"
+ ],
+ "code": {
+  "repo": "https://github.com/agent4ops/ambig-iac",
+  "commit": "25a5e29326a48fc76dad5d613477d65bf9e52084",
+  "license": "MIT",
+  "files_read": [
+   {
+    "path": "src/methods/dimension_aware_refinement.py",
+    "lines": 777
+   },
+   {
+    "path": "src/spec_generator.py",
+    "lines": 493
+   },
+   {
+    "path": "evaluate.py",
+    "lines": 396
+   },
+   {
+    "path": "src/edit_actions.py",
+    "lines": 362
+   },
+   {
+    "path": "src/methods/weighted_utils.py",
+    "lines": 314
+   },
+   {
+    "path": "src/spec_converter.py",
+    "lines": 173
+   },
+   {
+    "path": "main.py (lines 1 to 140 of 284)",
+    "lines": 140
+   },
+   {
+    "path": "src/methods/direct_random_q.py",
+    "lines": 98
+   },
+   {
+    "path": "src/utils/llm.py (lines 1 to 75 of 231)",
+    "lines": 75
+   },
+   {
+    "path": "src/user_proxy.py",
+    "lines": 72
+   },
+   {
+    "path": "src/config.py",
+    "lines": 48
+   },
+   {
+    "path": "src/methods/__init__.py",
+    "lines": 41
+   },
+   {
+    "path": "src/spec_types.py",
+    "lines": 37
+   },
+   {
+    "path": "src/methods/direct.py",
+    "lines": 14
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "main.py lines 141 to 284",
+   "reason": "CLI argument parsing and the task loop; run_task (lines 81 to 140) was read"
+  },
+  {
+   "path": "src/utils/llm.py lines 76 to 231",
+   "reason": "usage accounting, chat memory and the request call; client construction and defaults (lines 1 to 75) were read"
+  },
+  {
+   "path": "src/utils/build_deps.py (381 lines)",
+   "reason": "plan.json graph builder behind plan_to_spec; over the 3,000-line cap; to be checked by behaviour at the baseline stage (each reference scored against itself must give 1.0)"
+  },
+  {
+   "path": "src/datasets.py (220 lines)",
+   "reason": "dataset loaders; the task folder layout was checked by listing all 300 folders"
+  },
+  {
+   "path": "src/utils/utils.py (126 lines)",
+   "reason": "helpers such as is_awscc; not on the question-selection or scoring path"
+  },
+  {
+   "path": "src/methods/direct_random_q_anno.py (88 lines)",
+   "reason": "used by dimension_aware_refinement only when fix_round is set; neither main.py nor scripts/run.sh sets it (grep), so the default False applies"
+  },
+  {
+   "path": "src/methods/best_of_n.py (168 lines), src/methods/self_consistency.py (176 lines)",
+   "reason": "baselines; not part of the component to reproduce"
+  },
+  {
+   "path": "tests/ (6 files, 800 lines)",
+   "reason": "unit tests; to be run rather than read at the baseline stage"
+  },
+  {
+   "path": "datasets/ambig-iac/ (300 task folders, 2,101 files)",
+   "reason": "data, not code; counted and one task inspected"
+  },
+  {
+   "path": "uv.lock",
+   "reason": "lockfile"
+  },
+  {
+   "path": "arXiv 2604.02382v1",
+   "reason": "earlier version; only its method and metric text were read, to date the released code"
+  }
+ ],
+ "open_questions": [
+  "Which code produced the v2 tables? The released Python files were last changed on 2026-04-05; they have no entropy ranking, entropy floor, five-item shortlist, best-surviving-candidate output or exact-match Res+Attr F1, all of which v2 describes.",
+  "Table 6 says it uses a 100-task sample (Appendix B), yet its default cell (N=10, T=0.7: 64.69 / 32.31) equals the 300-task Claude Opus 4.6 row of Table 4.",
+  "Which released method is the paper's Direct Question Generation baseline (direct_random_q asks all K questions in one call) and which is Direct with K=0 (direct)? The paper does not map names to code.",
+  "How often does the 30-second GED timeout bind on the 300 references? Where it binds, the Structure score depends on machine speed.",
+  "Figures 3 and 4 do not state the backbone or the budget K behind them.",
+  "The paper fixes the proxy at GPT-4o-mini for every backbone. A free local run changes the proxy too; how much of the method gap survives a weaker proxy is unknown.",
+  "The 300 tasks come from IaC-Eval (CC BY 4.0) but are distributed under MIT; any reuse here should credit IaC-Eval."
+ ]
+}

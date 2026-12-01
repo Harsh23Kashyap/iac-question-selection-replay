@@ -1,0 +1,1 @@
+{"dev_tasks": [0, 30, 60, 90, 120, 150, 180, 210, 240, 270], "mean_gen_s": 18.78, "parse_counts": {"json": 51, "fence": 49, "recovered": 0}, "nonempty_of_100": 74, "mean_pool_size": 6.9, "tasks_pool_ge2": 10, "mean_round1_disagreements_pool_ge2": 57, "mean_anchor_struct": 0.4698, "mean_pool_best_struct": 0.5666, "mean_pool_mean_struct": 0.3334, "score_sec_max": 30.0005}

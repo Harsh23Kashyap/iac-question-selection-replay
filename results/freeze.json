@@ -1,0 +1,30 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T12:24:36+0530",
+ "files": {
+  "PROTOCOL.md": "eced86485b6d50eb05e19774fd788766aa6cd3d7ff10601d04110ae283b8f4bf",
+  "environment/inputs.lock.json": "ae064b1a51fe428652e11038e26fe77bb32ca1105b065a8e0fd07b96b5976a4d",
+  "environment/pyproject.toml": "3aaf233cfe2832e9a3ab55ad8280cb02254208dad870cd5dbe6452eabc48cd52",
+  "environment/uv.lock": "8d94f94a3224daa48bb355956831eb5263f56a9154e3b6a755bde54fba596f39",
+  "private/src-clone/ambig-iac/evaluate.py": "05e954d927d0a2e571c252f8b5962371e6ddf1dd7bde1a7af35409dc9bb7c5d0",
+  "private/src-clone/ambig-iac/src/datasets.py": "aa6158136db49172eae36b27665f0f6a5788b2ee5c2a057b63042536c7d70408",
+  "private/src-clone/ambig-iac/src/spec_converter.py": "03dcfeedadf16d4459dc63be18c4ed6e3ea211b66b3b14aff0198145386217dd",
+  "private/src-clone/ambig-iac/src/spec_generator.py": "01bdbbed7e2360ed3b64414201a272060b43a0f0cc3d46ff510e9fe54d591bf2",
+  "private/src-clone/ambig-iac/src/spec_types.py": "da74b1ea13c3709fda29a78aa6d57f425bf401bc3a31e6a02d5624fdec59af03",
+  "private/src-clone/ambig-iac/src/utils/build_deps.py": "b39e1ef487f59ae56974da6e5e958f01b5316278286714565ee66941ba54db40",
+  "private/src-clone/ambig-iac/src/utils/utils.py": "3e81128af7caa77319d93596df9ab4f68c746a7c5cf34255b9610ea3fcf59753",
+  "scripts/run_extension.py": "30351569b25257705c233378748c007bdb03302d685899825f2f123f61e54160",
+  "src/clarify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/clarify/analysis.py": "f1e605dd130cdcf37f7f1f3945b9577ccca70b4979f2fd76fbeb144474572c07",
+  "src/clarify/cohort.py": "eb83c813d530b57fec07a0fdded5df79efeadcbcd659b99d56988f97f59373e2",
+  "src/clarify/generate.py": "f15d95d29d087521c56a1905f0340a1b1ab48b56463d2bea4375fb46b668e604",
+  "src/clarify/genworker.py": "0145537bf739e5b2d33b42f7792818064f1aa0881926e4bb0929821f46057f8b",
+  "src/clarify/paths.py": "b788e243bf66f8037414d741b0337b41fb5f631caf40cb1bfa38472f8c463342",
+  "src/clarify/policies.py": "d919509fc7ccd7fa47815e8094a84758a9dd0844073be840f494e32b0756880d",
+  "src/clarify/pool.py": "e28e20d6a27f42f97219797b84027985215bbc25e071d74134025778f18e97dd",
+  "src/clarify/replay.py": "4ff47d2f2e123e58f1b1b38faf7d7b978801771bdba762543157ce28812b41ba",
+  "src/clarify/score.py": "4c5fcb332fbf0dd55d46396d906785e8f62d3176f72ebf5dd8fb2d3550fb017e",
+  "src/clarify/spec.py": "3c68145e23a69f7028c7cd6bd818dcaaff8d577ede60d33b678cd5454c05d01a",
+  "tests/test_replay.py": "f193f6481c3f20b9844e062931cf272f352288143e0601a204be688f19e92f25"
+ }
+}

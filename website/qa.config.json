@@ -1,0 +1,19 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-009-prefs"],
+  "steps": [
+    {"name": "pick task 3", "actions": [{"select": ["#task", "3"]}], "expect": [{"text": ["#evidence-h", "Task 3"]}, {"text": ["#difference", "task 3"]}]},
+    {"name": "next task", "actions": [{"click": "#next"}], "expect": [{"text": ["#evidence-h", "Task 4"]}]},
+    {"name": "compare with global entropy", "actions": [{"select": ["#compare", "entropy_global"]}], "expect": [{"text": ["#difference", "global entropy"]}]},
+    {"name": "step back one question", "actions": [{"click": "#back"}], "expect": [{"text": ["#playstate", "Paused at question"]}]},
+    {"name": "open the application disclosure", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]},
+    {"name": "open saved task from the first screen", "actions": [{"click": "#open-saved"}], "expect": [{"text": ["#evidence-h", "Task 1"]}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "Paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 tools/check_export.py {file}"},
+  "minTabStops": 8
+}

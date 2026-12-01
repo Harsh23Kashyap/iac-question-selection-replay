@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "data_sha256": "0f989faccb4edf7d756fe994d6251438fe99a35f80d66ed25cbf483e4f877ccd",
+ "claim_ids": [
+  "C3",
+  "C6"
+ ],
+ "exported_at": "2026-12-01T09:16:29.560Z",
+ "kind": "case card",
+ "task": 1,
+ "prompt": "I need to make sure one of our internal name‑lookup setups can be used from more than one private network, and it should work even as we add or remove networks over time.",
+ "pool_size": 8,
+ "a": {
+  "policy": "entropy_rr",
+  "struct": 0.4286,
+  "f1": 0.1053,
+  "asked": 4,
+  "selected": 0,
+  "trace": [
+   {
+    "axis": "resource",
+    "key": [
+     "aws_vpc"
+    ],
+    "H": 1,
+    "yes": true,
+    "alive": 4
+   },
+   {
+    "axis": "topology",
+    "key": [
+     "aws_elb",
+     "aws_vpc"
+    ],
+    "H": 0.8113,
+    "yes": false,
+    "alive": 3
+   },
+   {
+    "axis": "attribute",
+    "key": [
+     "aws_vpc",
+     "cidr_block"
+    ],
+    "H": 1.585,
+    "yes": false,
+    "alive": 2
+   },
+   {
+    "axis": "resource",
+    "key": [
+     "aws_route53"
+    ],
+    "H": 1,
+    "yes": false,
+    "alive": 1
+   }
+  ]
+ },
+ "b": {
+  "policy": "random",
+  "struct": 0.5411,
+  "f1": 0.127,
+  "asked": 4.65,
+  "selected": [
+   5,
+   1,
+   0,
+   0,
+   0,
+   3,
+   3,
+   2,
+   1,
+   0,
+   3,
+   3,
+   1,
+   0,
+   3,
+   3,
+   1,
+   2,
+   0,
+   3
+  ]
+ },
+ "difference_struct": -0.1125
+}

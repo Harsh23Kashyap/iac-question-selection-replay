@@ -1,0 +1,1 @@
+{"n_tasks": 300, "unique_managed_types": 165, "unique_types_incl_data": 171, "unique_non_aws_managed": ["null_resource", "random_id", "random_password", "random_string"], "families_token_after_aws": 47, "self_score_all_one": true, "self_score_not_one": [], "self_sec_ge_25": [], "self_sec_max": 18.594, "wall_s": 20.9}

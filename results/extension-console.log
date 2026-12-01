@@ -1,0 +1,4 @@
+started 2026-12-01T12:32:16+0530
+{"a": "entropy_rr", "b": "random", "key": "struct", "n": 100, "mean": 0.017404, "ci95": [-0.011465952499999998, 0.046487307500000005], "discordant": 96, "wilcoxon_p": 0.07817447810851207, "decision": "inconclusive"}
+exit_code 0
+finished 2026-12-01T13:15:23+0530

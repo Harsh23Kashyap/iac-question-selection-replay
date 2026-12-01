@@ -1,0 +1,179 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "This study tested whether the v2 entropy rule of arXiv 2604.02382 picks better infrastructure specs than random disagreement selection when both see the same candidate pool, the same answers and the same budget of 5 questions.",
+   "label": "locally frozen",
+   "evidence": ["PROTOCOL.md#question", "PROTOCOL.md#control", "results/freeze.json"],
+   "display_values": ["2604.02382", "5"]
+  },
+  {
+   "id": "C2",
+   "text": "Pools of up to 10 candidates came from Qwen2.5-1.5B-Instruct (MLX, 4-bit) on 100 of the 300 Ambig-IaC tasks; a perfect structural oracle answered every question, and nothing was regenerated.",
+   "label": "actual local execution",
+   "evidence": ["PROTOCOL.md#methods", "results/extension-run.json#/cohort_size", "results/extension-validation.json#/checks/4"],
+   "display_values": ["10", "100", "300"]
+  },
+  {
+   "id": "C3",
+   "text": "The entropy rule's Structure score was +0.017 above random selection (95% interval -0.011 to +0.046, 100 tasks), so the result is inconclusive.",
+   "label": "clean rerun",
+   "evidence": ["results/extension/analysis.json#/primary", "results/extension-validation.json#/recomputed/primary", "results/rerun.json#/primary_mean"],
+   "display_values": ["+0.017", "95%", "-0.011", "0.011", "+0.046", "100"]
+  },
+  {
+   "id": "C4",
+   "text": "96 of 100 tasks gave different scores under the two policies: 57 favoured the entropy rule, 39 favoured random selection and 4 tied.",
+   "label": "clean rerun",
+   "evidence": ["results/extension/analysis.json#/primary/discordant", "results/extension-validation.json#/recomputed/primary", "results/rerun.json#/matched"],
+   "display_values": ["96", "100", "57", "39", "4"]
+  },
+  {
+   "id": "C5",
+   "text": "Support needed the whole interval above 0 and a tie needed it inside -0.02 to +0.02; the interval met neither, although its 96 discordant tasks cleared the floor of 30.",
+   "label": "clean rerun",
+   "evidence": ["PROTOCOL.md#primary-endpoint", "results/extension/analysis.json#/primary/decision"],
+   "display_values": ["0", "-0.02", "0.02", "+0.02", "96", "30"]
+  },
+  {
+   "id": "C6",
+   "text": "Mean Structure over the 100 tasks: entropy rule 0.399, random selection 0.382, global entropy 0.375, no questions (anchor) 0.368, average pool member 0.337, best pool member 0.521.",
+   "label": "clean rerun",
+   "evidence": ["results/extension/analysis.json#/mean_struct", "results/rerun.json#/matched"],
+   "display_values": ["100", "0.399", "0.382", "0.375", "0.368", "0.337", "0.521"]
+  },
+  {
+   "id": "C7",
+   "text": "With a budget of 5, the entropy rule asked 3.61 questions per task on average, global entropy 4.20 and random selection 4.38.",
+   "label": "clean rerun",
+   "evidence": ["results/extension/analysis.json#/mean_asked", "results/rerun.json#/matched"],
+   "display_values": ["5", "3.61", "4.20", "4.38"]
+  },
+  {
+   "id": "C8",
+   "text": "The best pool member scored 0.184 above the average member (95% interval +0.167 to +0.201, 99 of 100 tasks discordant), the only contrast whose interval excludes 0.",
+   "label": "clean rerun",
+   "evidence": ["results/extension/analysis.json#/secondary/3", "results/extension-validation.json#/recomputed/secondary/3"],
+   "display_values": ["0.184", "95%", "+0.167", "+0.201", "99", "100", "0"]
+  },
+  {
+   "id": "C9",
+   "text": "Against the no-question anchor, the entropy rule gained +0.031 (-0.012 to +0.074) and random selection +0.013 (-0.014 to +0.043); both intervals include 0.",
+   "label": "clean rerun",
+   "evidence": ["results/extension/analysis.json#/secondary/0", "results/extension/analysis.json#/secondary/1"],
+   "display_values": ["+0.031", "-0.012", "0.012", "+0.074", "+0.013", "-0.014", "0.014", "+0.043", "0"]
+  },
+  {
+   "id": "C10",
+   "text": "On Res+Attr F1 the entropy rule minus random selection was +0.006 (-0.007 to +0.021), and with the survivor-mean selection rule the Structure difference was +0.020 (-0.005 to +0.045); both are inconclusive.",
+   "label": "clean rerun",
+   "evidence": ["results/extension/analysis.json#/secondary/4", "results/extension/analysis.json#/secondary/6"],
+   "display_values": ["+0.006", "-0.007", "0.007", "+0.021", "+0.020", "-0.005", "0.005", "+0.045"]
+  },
+  {
+   "id": "C11",
+   "text": "The per-task spread of the difference (SD 0.148) was larger than the 0.105 estimated from 10 development tasks, so the effect this design could detect at 100 tasks was 0.042, not the registered 0.029.",
+   "label": "actual local execution",
+   "evidence": ["results/findings-derived.json#/primary_d_sd", "results/findings-derived.json#/mde_80pct_at_n_with_observed_sd", "PROTOCOL.md#analysis-plan"],
+   "display_values": ["0.148", "0.105", "10", "100", "0.042", "0.029"]
+  },
+  {
+   "id": "C12",
+   "text": "The interval still contains an effect as large as the 2.76-point question-only gain that the paper's Table 12 implies at K = 15, so this sample cannot tell no effect from an effect of that size.",
+   "label": "authored diagnostic",
+   "evidence": ["GAP.md#weakness", "results/extension/analysis.json#/primary/ci95"],
+   "display_values": ["2.76", "12", "15"]
+  },
+  {
+   "id": "C13",
+   "text": "On the 10 development tasks used before the seal, the difference had the opposite sign (-0.033); that slice is not part of the result.",
+   "label": "actual local execution",
+   "evidence": ["results/baseline-dev/power-check.json#/entropy_rr_minus_random/mean", "results/exposure-ledger.md"],
+   "display_values": ["10", "-0.033", "0.033"]
+  },
+  {
+   "id": "C14",
+   "text": "743 of 1,000 generated candidates gave a non-empty spec, and the mean pool size after deduplication was 7.17.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension/outcomes.jsonl", "results/extension-validation.json#/checks/7", "results/extension-validation.json#/checks/12"],
+   "display_values": ["743", "1,000", "7.17"]
+  },
+  {
+   "id": "C15",
+   "text": "17 of 817 scorer calls took 25 seconds or more, in 11 tasks; on those pairs the 30-second edit-distance limit bound.",
+   "label": "actual local execution",
+   "evidence": ["results/extension/analysis.json#/scorer_calls_ge_25s", "results/findings-derived.json#/tasks_with_call_ge_25s"],
+   "display_values": ["17", "817", "25", "11", "30"]
+  },
+  {
+   "id": "C16",
+   "text": "Under first-survivor selection the no-question anchor was returned in 34 of 100 tasks with the entropy rule and in 0.502 of random runs on average.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension/outcomes.jsonl", "results/extension-validation.json#/checks/12"],
+   "display_values": ["34", "100", "0.502"]
+  },
+  {
+   "id": "C17",
+   "text": "A separately written validator passed 13 of 13 checks and rejected 9 of 9 planted corruptions; it did not recompute per-member scores.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-validation.json#/checks", "results/extension-validation.json#/corruption_tests"],
+   "display_values": ["13", "9"]
+  },
+  {
+   "id": "C18",
+   "text": "A clean rerun in a fresh environment rescored and replayed all 100 stored pools with 0 differences, and regenerating 10 pools gave 100 of 100 identical texts.",
+   "label": "clean rerun",
+   "evidence": ["results/rerun.json#/differences", "results/rerun.json#/regeneration_check"],
+   "display_values": ["100", "0", "10"]
+  },
+  {
+   "id": "C19",
+   "text": "The sealed run generated 100 of 100 pools on the first attempt and took 43 minutes on one laptop.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-run.json#/generation_attempts", "results/extension-run.json#/started", "results/extension-run.json#/finished"],
+   "display_values": ["100", "43"]
+  },
+  {
+   "id": "C20",
+   "text": "Before the seal, all 300 benchmark references scored 1.0 against themselves under the released scorer, and the references hold 167 AWS resource types when data sources are counted, the number the paper gives.",
+   "label": "actual local execution",
+   "evidence": ["BASELINE_FIDELITY.md#verdict", "results/baseline-dev/refs.json"],
+   "display_values": ["300", "1.0", "167"]
+  },
+  {
+   "id": "C21",
+   "text": "The v2 paper never compares its entropy ranking with random selection, and its released code chooses questions at random inside a 3:2:1 axis schedule.",
+   "label": "authored diagnostic",
+   "evidence": ["GAP.md#weakness", "SOURCES.md"],
+   "display_values": ["3:2:1"]
+  },
+  {
+   "id": "C22",
+   "text": "The entropy rule and the Res+Attr F1 used here were written for this study from the paper's Appendices A.4 and C.4, because the released code predates both.",
+   "label": "authored diagnostic",
+   "evidence": ["GAP.md#reproducible-here", "PROTOCOL.md#methods"],
+   "display_values": []
+  },
+  {
+   "id": "C23",
+   "text": "These results hold for one free 1.5B model, a perfect oracle, K = 5, no regeneration and first-survivor selection; they do not test the paper's hosted backbones, its user proxy or its absolute numbers.",
+   "label": "locally frozen",
+   "evidence": ["PROTOCOL.md#validation-scope"],
+   "display_values": ["1.5B", "5"]
+  },
+  {
+   "id": "C24",
+   "text": "Not run: the full 290-task cohort, a second local model, the released unit tests, regeneration, an LLM user proxy and the ATD baseline.",
+   "label": "unrun",
+   "evidence": ["PROTOCOL.md#unrun"],
+   "display_values": ["290"]
+  },
+  {
+   "id": "C25",
+   "text": "On 100 Ambig-IaC tasks, with candidate pools from a free 1.5B model and a perfect structural oracle, the v2 entropy rule scored 0.017 Structure above random disagreement selection (95% interval -0.011 to +0.046), an inconclusive result at this sample size.",
+   "label": "clean rerun",
+   "evidence": ["results/extension/analysis.json#/primary", "results/rerun.json#/primary_mean"],
+   "display_values": ["100", "1.5B", "0.017", "95%", "-0.011", "0.011", "+0.046"]
+  }
+ ]
+}

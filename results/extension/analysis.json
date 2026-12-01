@@ -1,0 +1,134 @@
+{
+ "n": 100,
+ "failed_generation": [],
+ "primary": {
+  "a": "entropy_rr",
+  "b": "random",
+  "key": "struct",
+  "n": 100,
+  "mean": 0.017404,
+  "ci95": [
+   -0.011465952499999998,
+   0.046487307500000005
+  ],
+  "discordant": 96,
+  "wilcoxon_p": 0.07817447810851207,
+  "decision": "inconclusive"
+ },
+ "secondary": [
+  {
+   "a": "entropy_rr",
+   "b": "anchor",
+   "key": "struct",
+   "n": 100,
+   "mean": 0.030859,
+   "ci95": [
+    -0.011710999999999996,
+    0.07427314999999995
+   ],
+   "discordant": 64,
+   "wilcoxon_p": 0.18767566996746,
+   "decision": "inconclusive"
+  },
+  {
+   "a": "random",
+   "b": "anchor",
+   "key": "struct",
+   "n": 100,
+   "mean": 0.013455000000000002,
+   "ci95": [
+    -0.0142885275,
+    0.04325377499999998
+   ],
+   "discordant": 95,
+   "wilcoxon_p": 0.7215870780169322,
+   "decision": "inconclusive"
+  },
+  {
+   "a": "entropy_rr",
+   "b": "entropy_global",
+   "key": "struct",
+   "n": 100,
+   "mean": 0.024364,
+   "ci95": [
+    -0.005056125000000001,
+    0.054668175
+   ],
+   "discordant": 55,
+   "wilcoxon_p": 0.10859634707376374,
+   "decision": "inconclusive"
+  },
+  {
+   "a": "pool_best",
+   "b": "pool_mean",
+   "key": "struct",
+   "n": 100,
+   "mean": 0.18402163809523814,
+   "ci95": [
+    0.1674314397321429,
+    0.20054635617063488
+   ],
+   "discordant": 99,
+   "wilcoxon_p": 5.697220948724935e-18,
+   "decision": "a higher than b"
+  },
+  {
+   "a": "entropy_rr",
+   "b": "random",
+   "key": "f1",
+   "n": 100,
+   "mean": 0.006419126205215651,
+   "ci95": [
+    -0.006857677072261377,
+    0.0210801754119686
+   ],
+   "discordant": 51,
+   "wilcoxon_p": 0.2302155639152592,
+   "decision": "inconclusive"
+  },
+  {
+   "a": "entropy_rr",
+   "b": "anchor",
+   "key": "f1",
+   "n": 100,
+   "mean": 0.007692973370638088,
+   "ci95": [
+    -0.010392568455343634,
+    0.02713638846823027
+   ],
+   "discordant": 31,
+   "wilcoxon_p": 0.5241780694060223,
+   "decision": "inconclusive"
+  },
+  {
+   "a": "entropy_rr",
+   "b": "random",
+   "key": "survivor_mean_struct",
+   "n": 100,
+   "mean": 0.0200881975,
+   "ci95": [
+    -0.004736807562499998,
+    0.0449249779375
+   ],
+   "discordant": 98,
+   "wilcoxon_p": 0.08600419748084744,
+   "decision": "inconclusive"
+  }
+ ],
+ "mean_struct": {
+  "anchor": 0.36842199999999997,
+  "entropy_rr": 0.399281,
+  "entropy_global": 0.374917,
+  "random": 0.381877,
+  "pool_mean": 0.3369793619047619,
+  "pool_best": 0.5210009999999999
+ },
+ "mean_asked": {
+  "entropy_rr": 3.61,
+  "entropy_global": 4.2,
+  "random": 4.376
+ },
+ "scorer_calls": 817,
+ "scorer_calls_ge_25s": 17,
+ "wall_s": 2585.7
+}

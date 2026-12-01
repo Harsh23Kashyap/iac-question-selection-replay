@@ -1,0 +1,11 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "failure_kept": false,
+ "cohort_size": 100,
+ "outputs": [
+  "results/extension/outcomes.jsonl",
+  "results/extension/analysis.json",
+  "results/extension/progress.jsonl"
+ ]
+}

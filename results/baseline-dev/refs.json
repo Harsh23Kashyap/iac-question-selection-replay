@@ -1,0 +1,4415 @@
+{
+ "summary": {
+  "n_tasks": 300,
+  "unique_managed_types": 165,
+  "unique_types_incl_data": 171,
+  "unique_non_aws_managed": [
+   "null_resource",
+   "random_id",
+   "random_password",
+   "random_string"
+  ],
+  "families_token_after_aws": 47,
+  "self_score_all_one": true,
+  "self_score_not_one": [],
+  "self_sec_ge_25": [],
+  "self_sec_max": 18.594,
+  "wall_s": 20.9
+ },
+ "rows": [
+  {
+   "task": 0,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 18.5856,
+   "types": [
+    "aws_cloudwatch_log_group",
+    "aws_cloudwatch_log_resource_policy",
+    "aws_route53_query_log",
+    "aws_route53_zone",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 5,
+   "n_edges": 5
+  },
+  {
+   "task": 1,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_route53_vpc_association_authorization",
+    "aws_route53_zone",
+    "aws_route53_zone_association",
+    "aws_vpc",
+    "aws_vpc"
+   ],
+   "n_nodes": 5,
+   "n_edges": 4
+  },
+  {
+   "task": 2,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_elb",
+    "aws_route53_record",
+    "aws_route53_zone"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 3,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0011,
+   "types": [
+    "aws_db_instance",
+    "aws_db_instance",
+    "aws_db_instance",
+    "aws_db_instance",
+    "aws_route53_record",
+    "aws_route53_record",
+    "aws_route53_record",
+    "aws_route53_zone"
+   ],
+   "n_nodes": 8,
+   "n_edges": 3
+  },
+  {
+   "task": 4,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0013,
+   "types": [
+    "aws_db_instance",
+    "aws_db_instance",
+    "aws_db_subnet_group",
+    "aws_route53_record",
+    "aws_route53_record",
+    "aws_route53_zone",
+    "aws_route53_zone",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 11,
+   "n_edges": 7
+  },
+  {
+   "task": 5,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_db_instance",
+    "aws_db_instance",
+    "aws_db_instance",
+    "aws_route53_record",
+    "aws_route53_record",
+    "aws_route53_zone"
+   ],
+   "n_nodes": 6,
+   "n_edges": 3
+  },
+  {
+   "task": 6,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_elastic_beanstalk_application",
+    "aws_elastic_beanstalk_environment",
+    "aws_iam_instance_profile",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment"
+   ],
+   "n_nodes": 5,
+   "n_edges": 4
+  },
+  {
+   "task": 7,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0018,
+   "types": [
+    "aws_elastic_beanstalk_application",
+    "aws_elastic_beanstalk_application",
+    "aws_elastic_beanstalk_application_version",
+    "aws_elastic_beanstalk_application_version",
+    "aws_elastic_beanstalk_environment",
+    "aws_elastic_beanstalk_environment",
+    "aws_iam_instance_profile",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_route53_record",
+    "aws_route53_record",
+    "aws_route53_zone",
+    "aws_s3_bucket",
+    "aws_s3_object",
+    "aws_s3_object"
+   ],
+   "n_nodes": 15,
+   "n_edges": 10
+  },
+  {
+   "task": 8,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_route53_record",
+    "aws_route53_zone"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 9,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_route53_record",
+    "aws_route53_zone"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 10,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 18.5854,
+   "types": [
+    "aws_route53_record",
+    "aws_route53_zone"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 11,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_route53_record",
+    "aws_route53_zone"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 12,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0011,
+   "types": [
+    "aws_elastic_beanstalk_application",
+    "aws_elastic_beanstalk_environment",
+    "aws_iam_instance_profile",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment"
+   ],
+   "n_nodes": 5,
+   "n_edges": 4
+  },
+  {
+   "task": 13,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_elastic_beanstalk_application",
+    "aws_elastic_beanstalk_configuration_template"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 14,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_elastic_beanstalk_application",
+    "aws_elastic_beanstalk_configuration_template"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 15,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_elastic_beanstalk_application"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 16,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_elastic_beanstalk_application",
+    "aws_iam_role"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 17,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_elastic_beanstalk_application",
+    "aws_iam_role"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 18,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_role",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 19,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_role"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 20,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 18.5874,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_role",
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 21,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_role",
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 22,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_role",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 23,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_role",
+    "aws_s3_bucket",
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 4,
+   "n_edges": 2
+  },
+  {
+   "task": 24,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_role",
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 25,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_role",
+    "aws_s3_bucket",
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 4,
+   "n_edges": 2
+  },
+  {
+   "task": 26,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_lex_bot",
+    "aws_lex_intent"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 27,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_lex_bot",
+    "aws_lex_intent"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 28,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_lex_bot",
+    "aws_lex_intent",
+    "aws_lex_slot_type"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 29,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_lex_bot",
+    "aws_lex_intent"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 30,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 18.5893,
+   "types": [
+    "aws_lex_bot",
+    "aws_lex_intent"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 31,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_lex_bot",
+    "aws_lex_intent",
+    "aws_lex_intent",
+    "aws_lex_intent",
+    "aws_lex_intent",
+    "aws_lex_intent"
+   ],
+   "n_nodes": 6,
+   "n_edges": 1
+  },
+  {
+   "task": 32,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_lex_bot",
+    "aws_lex_intent",
+    "aws_lex_intent",
+    "aws_lex_intent"
+   ],
+   "n_nodes": 4,
+   "n_edges": 1
+  },
+  {
+   "task": 33,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_lex_bot",
+    "aws_lex_intent"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 34,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_connect_bot_association",
+    "aws_connect_instance",
+    "aws_lex_bot",
+    "aws_lex_intent",
+    "data.aws_region"
+   ],
+   "n_nodes": 5,
+   "n_edges": 4
+  },
+  {
+   "task": 35,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_kinesis_stream"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 36,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_kinesis_analytics_application",
+    "aws_kinesis_stream",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 7,
+   "n_edges": 7
+  },
+  {
+   "task": 37,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_iam_role",
+    "aws_kinesisanalyticsv2_application",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 38,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_iam_role",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_s3_bucket",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 39,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.001,
+   "types": [
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_redshift_cluster",
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 6,
+   "n_edges": 7
+  },
+  {
+   "task": 40,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 18.594,
+   "types": [
+    "aws_elasticsearch_domain",
+    "aws_elasticsearch_domain_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_s3_bucket",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 8,
+   "n_edges": 8
+  },
+  {
+   "task": 41,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0012,
+   "types": [
+    "aws_iam_role",
+    "aws_iam_role_policy",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_opensearch_domain",
+    "aws_opensearch_domain_policy",
+    "aws_s3_bucket",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 9,
+   "n_edges": 10
+  },
+  {
+   "task": 42,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_iam_role",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_s3_bucket",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 43,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0011,
+   "types": [
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_opensearchserverless_collection",
+    "aws_opensearchserverless_security_policy",
+    "aws_s3_bucket",
+    "data.aws_caller_identity",
+    "data.aws_region"
+   ],
+   "n_nodes": 9,
+   "n_edges": 10
+  },
+  {
+   "task": 44,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0031,
+   "types": [
+    "aws_elasticsearch_domain",
+    "aws_iam_role",
+    "aws_iam_role_policy",
+    "aws_internet_gateway",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_s3_bucket",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 20,
+   "n_edges": 22
+  },
+  {
+   "task": 45,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 5,
+   "n_edges": 5
+  },
+  {
+   "task": 46,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0029,
+   "types": [
+    "aws_iam_role",
+    "aws_iam_role_policy",
+    "aws_internet_gateway",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_opensearch_domain",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_s3_bucket",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 19,
+   "n_edges": 21
+  },
+  {
+   "task": 47,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_kinesis_video_stream"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 48,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_kinesis_stream",
+    "aws_kinesis_stream_consumer"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 49,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_iam_role",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_s3_bucket",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 50,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 18.5856,
+   "types": [
+    "aws_kinesis_analytics_application"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 51,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_iam_role",
+    "aws_kinesisanalyticsv2_application",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 52,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0011,
+   "types": [
+    "aws_iam_role",
+    "aws_iam_role_policy",
+    "aws_kendra_data_source",
+    "aws_kendra_index"
+   ],
+   "n_nodes": 4,
+   "n_edges": 4
+  },
+  {
+   "task": 53,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_iam_role",
+    "aws_iam_role_policy",
+    "aws_kendra_data_source",
+    "aws_kendra_index"
+   ],
+   "n_nodes": 4,
+   "n_edges": 4
+  },
+  {
+   "task": 54,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_iam_role",
+    "aws_iam_role_policy",
+    "aws_kendra_index"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 55,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_iam_role",
+    "aws_iam_role_policy",
+    "aws_kendra_index"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 56,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_route53_zone"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 57,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_route53_record",
+    "aws_route53_zone"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 58,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_route53_record",
+    "aws_route53_zone",
+    "aws_vpc"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 59,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_cloudwatch_metric_alarm",
+    "aws_route53_health_check"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 60,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 18.5866,
+   "types": [
+    "aws_route53_record",
+    "aws_route53_record",
+    "aws_route53_zone"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 61,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_route53_traffic_policy"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 62,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0014,
+   "types": [
+    "aws_eks_cluster",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_availability_zones",
+    "data.aws_region"
+   ],
+   "n_nodes": 9,
+   "n_edges": 6
+  },
+  {
+   "task": 63,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0011,
+   "types": [
+    "aws_eks_cluster",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_availability_zones",
+    "data.aws_region"
+   ],
+   "n_nodes": 9,
+   "n_edges": 6
+  },
+  {
+   "task": 64,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0018,
+   "types": [
+    "aws_eks_cluster",
+    "aws_eks_fargate_profile",
+    "aws_iam_role",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "null_resource",
+    "data.aws_availability_zones",
+    "data.aws_eks_cluster_auth"
+   ],
+   "n_nodes": 13,
+   "n_edges": 14
+  },
+  {
+   "task": 65,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_eks_access_entry",
+    "aws_eks_cluster",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 7,
+   "n_edges": 6
+  },
+  {
+   "task": 66,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_eks_access_policy_association",
+    "aws_eks_cluster",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_user",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 8,
+   "n_edges": 6
+  },
+  {
+   "task": 67,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.001,
+   "types": [
+    "aws_eks_addon",
+    "aws_eks_cluster",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 7,
+   "n_edges": 5
+  },
+  {
+   "task": 68,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0014,
+   "types": [
+    "aws_eks_cluster",
+    "aws_eks_fargate_profile",
+    "aws_iam_role",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 10,
+   "n_edges": 7
+  },
+  {
+   "task": 69,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 70,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 18.5901,
+   "types": [
+    "aws_eks_cluster",
+    "aws_eks_identity_provider_config",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 8,
+   "n_edges": 5
+  },
+  {
+   "task": 71,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0032,
+   "types": [
+    "aws_eks_cluster",
+    "aws_eks_node_group",
+    "aws_iam_role",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_internet_gateway",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 20,
+   "n_edges": 17
+  },
+  {
+   "task": 72,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0013,
+   "types": [
+    "aws_eks_cluster",
+    "aws_eks_pod_identity_association",
+    "aws_iam_role",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 11,
+   "n_edges": 8
+  },
+  {
+   "task": 73,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.001,
+   "types": [
+    "aws_eks_cluster",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 7,
+   "n_edges": 5
+  },
+  {
+   "task": 74,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_eks_cluster",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_iam_role_policy_attachment",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 7,
+   "n_edges": 5
+  },
+  {
+   "task": 75,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_policy"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 76,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_acl",
+    "aws_s3_bucket_ownership_controls",
+    "aws_s3_bucket_public_access_block",
+    "aws_s3_bucket_server_side_encryption_configuration"
+   ],
+   "n_nodes": 5,
+   "n_edges": 5
+  },
+  {
+   "task": 77,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_versioning"
+   ],
+   "n_nodes": 2,
+   "n_edges": 0
+  },
+  {
+   "task": 78,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_dynamodb_table",
+    "aws_s3_bucket",
+    "aws_s3_bucket_public_access_block",
+    "aws_s3_bucket_server_side_encryption_configuration",
+    "aws_s3_bucket_versioning"
+   ],
+   "n_nodes": 5,
+   "n_edges": 3
+  },
+  {
+   "task": 79,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_request_payment_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 0
+  },
+  {
+   "task": 80,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_public_access_block"
+   ],
+   "n_nodes": 2,
+   "n_edges": 0
+  },
+  {
+   "task": 81,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_s3_bucket_object"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 82,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "data.aws_ami"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 83,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "data.aws_ami"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 84,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_elasticache_cluster"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 85,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_elasticache_cluster"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 86,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_elasticache_user"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 87,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0025,
+   "types": [
+    "aws_elasticache_user"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 88,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_elasticache_user"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 89,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_elasticache_user",
+    "aws_elasticache_user_group"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 90,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_elasticache_user",
+    "aws_elasticache_user",
+    "aws_elasticache_user_group",
+    "aws_elasticache_user_group_association"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 91,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_redshift_cluster"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 92,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_usage_limit"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 93,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_endpoint_authorization"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 94,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_snapshot_schedule",
+    "aws_redshift_snapshot_schedule_association"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 95,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_redshift_subnet_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 4,
+   "n_edges": 2
+  },
+  {
+   "task": 96,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_internet_gateway",
+    "aws_redshift_cluster",
+    "aws_redshift_subnet_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 7,
+   "n_edges": 5
+  },
+  {
+   "task": 97,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_redshift_cluster",
+    "aws_redshift_cluster_iam_roles"
+   ],
+   "n_nodes": 4,
+   "n_edges": 4
+  },
+  {
+   "task": 98,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_resource_policy"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 99,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_endpoint_access",
+    "aws_redshift_subnet_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 7,
+   "n_edges": 5
+  },
+  {
+   "task": 100,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lambda_layer_version"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 101,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_cloudwatch_composite_alarm",
+    "aws_cloudwatch_metric_alarm"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 102,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0003,
+   "types": [
+    "aws_cloudwatch_metric_alarm"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 103,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0003,
+   "types": [
+    "aws_dynamodb_contributor_insights"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 104,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_table"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 105,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_table",
+    "aws_dynamodb_table_item"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 106,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_table",
+    "aws_dynamodb_table_replica"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 107,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_dax_cluster",
+    "aws_iam_role"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 108,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_dax_parameter_group"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 109,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_dax_subnet_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 4,
+   "n_edges": 2
+  },
+  {
+   "task": 110,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_dynamodb_table"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 111,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_iam_role",
+    "aws_sagemaker_domain",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 5,
+   "n_edges": 5
+  },
+  {
+   "task": 112,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_iam_role",
+    "aws_sagemaker_domain",
+    "aws_sagemaker_user_profile",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 6,
+   "n_edges": 6
+  },
+  {
+   "task": 113,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "data.aws_ami"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 114,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_elasticache_cluster"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 115,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_elasticache_user"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 116,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_elasticache_user"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 117,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_elasticache_user"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 118,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_contributor_insights"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 119,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dax_cluster",
+    "aws_iam_role"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 120,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0019,
+   "types": [
+    "aws_internet_gateway",
+    "aws_msk_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 14,
+   "n_edges": 12
+  },
+  {
+   "task": 121,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.002,
+   "types": [
+    "aws_internet_gateway",
+    "aws_msk_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 14,
+   "n_edges": 12
+  },
+  {
+   "task": 122,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.002,
+   "types": [
+    "aws_internet_gateway",
+    "aws_msk_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 14,
+   "n_edges": 12
+  },
+  {
+   "task": 123,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0022,
+   "types": [
+    "aws_cloudwatch_log_group",
+    "aws_internet_gateway",
+    "aws_msk_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 15,
+   "n_edges": 13
+  },
+  {
+   "task": 124,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0027,
+   "types": [
+    "aws_cloudwatch_log_group",
+    "aws_internet_gateway",
+    "aws_msk_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_s3_bucket",
+    "aws_s3_bucket_acl",
+    "aws_s3_bucket_ownership_controls",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 18,
+   "n_edges": 16
+  },
+  {
+   "task": 125,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0032,
+   "types": [
+    "aws_iam_role",
+    "aws_internet_gateway",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_msk_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_s3_bucket",
+    "aws_s3_bucket_acl",
+    "aws_s3_bucket_ownership_controls",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 20,
+   "n_edges": 20
+  },
+  {
+   "task": 126,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0021,
+   "types": [
+    "aws_internet_gateway",
+    "aws_kms_key",
+    "aws_msk_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 15,
+   "n_edges": 13
+  },
+  {
+   "task": 127,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0021,
+   "types": [
+    "aws_internet_gateway",
+    "aws_msk_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 15,
+   "n_edges": 12
+  },
+  {
+   "task": 128,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.002,
+   "types": [
+    "aws_internet_gateway",
+    "aws_msk_serverless_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 14,
+   "n_edges": 12
+  },
+  {
+   "task": 129,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0024,
+   "types": [
+    "aws_internet_gateway",
+    "aws_msk_serverless_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 14,
+   "n_edges": 12
+  },
+  {
+   "task": 130,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.002,
+   "types": [
+    "aws_internet_gateway",
+    "aws_msk_serverless_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 14,
+   "n_edges": 12
+  },
+  {
+   "task": 131,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0019,
+   "types": [
+    "aws_internet_gateway",
+    "aws_msk_serverless_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 14,
+   "n_edges": 12
+  },
+  {
+   "task": 132,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0037,
+   "types": [
+    "aws_cloudwatch_log_group",
+    "aws_iam_role",
+    "aws_internet_gateway",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_kms_key",
+    "aws_msk_cluster",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_s3_bucket",
+    "aws_s3_bucket_acl",
+    "aws_s3_bucket_ownership_controls",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 22,
+   "n_edges": 22
+  },
+  {
+   "task": 133,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0063,
+   "types": [
+    "aws_cloudwatch_log_group",
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_internet_gateway",
+    "aws_kinesis_firehose_delivery_stream",
+    "aws_kms_key",
+    "aws_msk_cluster",
+    "aws_mskconnect_connector",
+    "aws_mskconnect_custom_plugin",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_s3_bucket",
+    "aws_s3_bucket",
+    "aws_s3_bucket_acl",
+    "aws_s3_bucket_ownership_controls",
+    "aws_s3_object",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_availability_zones",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 29,
+   "n_edges": 34
+  },
+  {
+   "task": 134,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_rds_cluster",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 0
+  },
+  {
+   "task": 135,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_rds_cluster",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 0
+  },
+  {
+   "task": 136,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_rds_cluster",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 0
+  },
+  {
+   "task": 137,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_rds_cluster",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 0
+  },
+  {
+   "task": 138,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_db_instance",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 0
+  },
+  {
+   "task": 139,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 140,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_dynamodb_table"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 141,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_table"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 142,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_table"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 143,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_dax_cluster",
+    "aws_iam_role"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 144,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_dax_parameter_group"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 145,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_dax_subnet_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 4,
+   "n_edges": 2
+  },
+  {
+   "task": 146,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_table"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 147,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_table"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 148,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_table"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 149,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_dynamodb_table"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 150,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_vpc"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 151,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_internet_gateway",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 152,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_egress_only_internet_gateway",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 153,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 154,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_network_acl",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 155,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_vpc",
+    "aws_vpc",
+    "aws_vpc_peering_connection"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 156,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_internet_gateway",
+    "aws_route_table",
+    "aws_vpc"
+   ],
+   "n_nodes": 3,
+   "n_edges": 3
+  },
+  {
+   "task": 157,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_instance",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_ami"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 158,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_neptune_cluster",
+    "aws_neptune_cluster_parameter_group"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 159,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_neptune_subnet_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 4,
+   "n_edges": 2
+  },
+  {
+   "task": 160,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_neptune_cluster",
+    "aws_neptune_cluster_instance",
+    "aws_neptune_cluster_parameter_group",
+    "aws_neptune_parameter_group"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 161,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector_group"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 162,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector_group"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 163,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector_group"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 164,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector_group"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 165,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector_logging"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 166,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector_logging"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 167,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector_logging"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 168,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector_streaming"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 169,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_chime_voice_connector",
+    "aws_chime_voice_connector_streaming"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 170,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_endpoint_access",
+    "aws_redshift_subnet_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 7,
+   "n_edges": 5
+  },
+  {
+   "task": 171,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0011,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_endpoint_access",
+    "aws_redshift_subnet_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 7,
+   "n_edges": 5
+  },
+  {
+   "task": 172,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_event_subscription",
+    "aws_sns_topic"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 173,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_event_subscription",
+    "aws_sns_topic"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 174,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_event_subscription",
+    "aws_redshift_parameter_group",
+    "aws_sns_topic"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 175,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_redshift_cluster",
+    "aws_redshift_event_subscription",
+    "aws_redshift_parameter_group",
+    "aws_sns_topic"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 176,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_iam_group",
+    "aws_iam_group_membership",
+    "aws_iam_user",
+    "aws_iam_user"
+   ],
+   "n_nodes": 4,
+   "n_edges": 2
+  },
+  {
+   "task": 177,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_iam_group",
+    "aws_iam_group_policy_attachment",
+    "aws_iam_policy",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 178,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_iam_user",
+    "aws_iam_user_ssh_key"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 179,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_iam_group"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 180,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_iam_user"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 181,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_iam_virtual_mfa_device"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 182,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 183,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 184,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_accelerate_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 185,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_acl",
+    "aws_s3_bucket_ownership_controls"
+   ],
+   "n_nodes": 3,
+   "n_edges": 3
+  },
+  {
+   "task": 186,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket",
+    "aws_s3_bucket_analytics_configuration"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 187,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_intelligent_tiering_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 188,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket",
+    "aws_s3_bucket_inventory"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 189,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket",
+    "aws_s3_bucket_inventory"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 190,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_notification",
+    "aws_sns_topic"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 191,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_object_lock_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 192,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_kms_key",
+    "aws_s3_bucket",
+    "aws_s3_bucket_server_side_encryption_configuration"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 193,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_cors_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 194,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_cors_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 195,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_website_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 196,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_website_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 197,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_public_access_block"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 198,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_request_payment_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 199,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_request_payment_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 200,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_request_payment_configuration"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 201,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_versioning"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 202,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket_versioning"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 203,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket",
+    "aws_s3_bucket_logging"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 204,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_s3_bucket",
+    "aws_s3_bucket",
+    "aws_s3_bucket_logging"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 205,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_s3_bucket",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 7,
+   "n_edges": 6
+  },
+  {
+   "task": 206,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_s3_bucket",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 7,
+   "n_edges": 6
+  },
+  {
+   "task": 207,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_s3_bucket",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 7,
+   "n_edges": 6
+  },
+  {
+   "task": 208,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0012,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_s3_bucket",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 10,
+   "n_edges": 12
+  },
+  {
+   "task": 209,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0012,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_s3_bucket",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 10,
+   "n_edges": 12
+  },
+  {
+   "task": 210,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0012,
+   "types": [
+    "aws_codebuild_project",
+    "aws_iam_policy",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_s3_bucket",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_iam_policy_document",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 10,
+   "n_edges": 12
+  },
+  {
+   "task": 211,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_backup_plan",
+    "aws_backup_selection",
+    "aws_backup_vault",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_instance",
+    "data.aws_ami",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 8,
+   "n_edges": 7
+  },
+  {
+   "task": 212,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_backup_plan",
+    "aws_backup_selection",
+    "aws_backup_vault",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_instance",
+    "data.aws_ami",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 8,
+   "n_edges": 7
+  },
+  {
+   "task": 213,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.001,
+   "types": [
+    "aws_backup_plan",
+    "aws_backup_selection",
+    "aws_backup_vault",
+    "aws_iam_role",
+    "aws_iam_role_policy_attachment",
+    "aws_instance",
+    "data.aws_ami",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 8,
+   "n_edges": 7
+  },
+  {
+   "task": 214,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.001,
+   "types": [
+    "aws_cloudfront_distribution",
+    "aws_cloudfront_origin_access_control",
+    "aws_route53_record",
+    "aws_route53_zone",
+    "aws_s3_bucket",
+    "aws_s3_bucket_policy",
+    "aws_s3_object",
+    "aws_s3_object"
+   ],
+   "n_nodes": 8,
+   "n_edges": 7
+  },
+  {
+   "task": 215,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_cloudfront_distribution",
+    "aws_cloudfront_origin_access_control",
+    "aws_route53_record",
+    "aws_route53_zone",
+    "aws_s3_bucket",
+    "aws_s3_bucket_policy",
+    "aws_s3_object",
+    "aws_s3_object"
+   ],
+   "n_nodes": 8,
+   "n_edges": 7
+  },
+  {
+   "task": 216,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0007,
+   "types": [
+    "aws_cloudfront_distribution",
+    "aws_cloudfront_origin_access_control",
+    "aws_route53_record",
+    "aws_route53_zone",
+    "aws_s3_bucket"
+   ],
+   "n_nodes": 5,
+   "n_edges": 4
+  },
+  {
+   "task": 217,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.001,
+   "types": [
+    "aws_cloudfront_distribution",
+    "aws_cloudfront_origin_access_control",
+    "aws_route53_record",
+    "aws_route53_record",
+    "aws_route53_zone",
+    "aws_s3_bucket",
+    "aws_s3_bucket_policy",
+    "aws_s3_object",
+    "aws_s3_object"
+   ],
+   "n_nodes": 9,
+   "n_edges": 7
+  },
+  {
+   "task": 218,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_db_instance",
+    "random_id",
+    "random_password"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 219,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_db_instance",
+    "random_id",
+    "random_password"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 220,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_db_instance",
+    "aws_security_group",
+    "random_string",
+    "data.aws_region"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 221,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_db_instance",
+    "aws_security_group",
+    "random_string",
+    "data.aws_region"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 222,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_db_instance",
+    "aws_security_group",
+    "random_string",
+    "data.aws_region"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 223,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_option_group"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 224,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0003,
+   "types": [
+    "aws_db_option_group"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 225,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_lightsail_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 226,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lightsail_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 227,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lightsail_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 228,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lightsail_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 229,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lightsail_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 230,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_lightsail_instance",
+    "aws_lightsail_static_ip",
+    "aws_lightsail_static_ip_attachment"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 231,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lightsail_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 232,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lightsail_database"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 233,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0003,
+   "types": [
+    "aws_lightsail_database"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 234,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lightsail_database"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 235,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_lightsail_database"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 236,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lightsail_database"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 237,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_lightsail_disk",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 238,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_lightsail_disk",
+    "aws_lightsail_disk_attachment",
+    "aws_lightsail_instance",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 4,
+   "n_edges": 4
+  },
+  {
+   "task": 239,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_lightsail_disk",
+    "aws_lightsail_disk_attachment",
+    "aws_lightsail_instance",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 4,
+   "n_edges": 4
+  },
+  {
+   "task": 240,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_lightsail_disk",
+    "aws_lightsail_disk",
+    "aws_lightsail_disk_attachment",
+    "aws_lightsail_disk_attachment",
+    "aws_lightsail_instance",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 6,
+   "n_edges": 4
+  },
+  {
+   "task": 241,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_lightsail_bucket",
+    "aws_lightsail_bucket_resource_access",
+    "aws_lightsail_instance"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 242,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_lightsail_certificate"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 243,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_lightsail_bucket",
+    "aws_lightsail_distribution"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 244,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_lightsail_distribution",
+    "aws_lightsail_instance",
+    "aws_lightsail_static_ip",
+    "aws_lightsail_static_ip_attachment",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 5,
+   "n_edges": 6
+  },
+  {
+   "task": 245,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_glacier_vault"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 246,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_glacier_vault"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 247,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_dlm_lifecycle_policy",
+    "aws_glacier_vault"
+   ],
+   "n_nodes": 2,
+   "n_edges": 0
+  },
+  {
+   "task": 248,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_glacier_vault",
+    "aws_sns_topic",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 249,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_glacier_vault",
+    "aws_sns_topic",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 250,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_glacier_vault",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 251,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_glacier_vault",
+    "aws_glacier_vault_lock",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 3,
+   "n_edges": 3
+  },
+  {
+   "task": 252,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_glacier_vault",
+    "aws_glacier_vault_lock",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 3,
+   "n_edges": 3
+  },
+  {
+   "task": 253,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_glacier_vault",
+    "aws_sns_topic"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 254,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0014,
+   "types": [
+    "aws_instance",
+    "aws_lb",
+    "aws_lb_listener",
+    "aws_lb_target_group",
+    "aws_lb_target_group_attachment",
+    "aws_security_group",
+    "aws_security_group",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_egress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "aws_vpc_security_group_ingress_rule",
+    "data.aws_ami",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 13,
+   "n_edges": 9
+  },
+  {
+   "task": 255,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 256,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 257,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 258,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 259,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 260,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 261,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance",
+    "aws_db_instance"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 262,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 263,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 264,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 265,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 266,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 267,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_db_instance"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 268,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_db_instance",
+    "aws_kms_key"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 269,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_db_instance",
+    "aws_db_snapshot"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 270,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_efs_file_system"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 271,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_efs_file_system"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 272,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_efs_file_system",
+    "aws_efs_file_system_policy",
+    "data.aws_iam_policy_document"
+   ],
+   "n_nodes": 3,
+   "n_edges": 3
+  },
+  {
+   "task": 273,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_efs_backup_policy",
+    "aws_efs_file_system"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 274,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0009,
+   "types": [
+    "aws_efs_file_system",
+    "aws_efs_mount_target",
+    "aws_subnet",
+    "aws_vpc"
+   ],
+   "n_nodes": 4,
+   "n_edges": 3
+  },
+  {
+   "task": 275,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_internet_gateway",
+    "aws_route_table",
+    "aws_vpc"
+   ],
+   "n_nodes": 3,
+   "n_edges": 3
+  },
+  {
+   "task": 276,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_internet_gateway",
+    "aws_route_table",
+    "aws_vpc"
+   ],
+   "n_nodes": 3,
+   "n_edges": 3
+  },
+  {
+   "task": 277,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_internet_gateway",
+    "aws_route_table",
+    "aws_vpc"
+   ],
+   "n_nodes": 3,
+   "n_edges": 3
+  },
+  {
+   "task": 278,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_internet_gateway",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 279,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_internet_gateway",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 280,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_internet_gateway",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 281,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_internet_gateway",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 282,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0012,
+   "types": [
+    "aws_db_subnet_group",
+    "aws_internet_gateway",
+    "aws_route_table",
+    "aws_route_table_association",
+    "aws_route_table_association",
+    "aws_security_group",
+    "aws_subnet",
+    "aws_subnet",
+    "aws_vpc",
+    "data.aws_availability_zones"
+   ],
+   "n_nodes": 10,
+   "n_edges": 9
+  },
+  {
+   "task": 283,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_egress_only_internet_gateway"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 284,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0003,
+   "types": [
+    "aws_egress_only_internet_gateway"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 285,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_vpc_dhcp_options",
+    "aws_vpc_dhcp_options_association"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 286,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0008,
+   "types": [
+    "aws_vpc_dhcp_options",
+    "aws_vpc_dhcp_options_association"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 287,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_vpc_dhcp_options",
+    "aws_vpc_dhcp_options_association"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 288,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_vpc",
+    "aws_vpc_dhcp_options",
+    "aws_vpc_dhcp_options_association"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 289,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_vpc",
+    "aws_vpc_dhcp_options",
+    "aws_vpc_dhcp_options_association"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 290,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_vpc",
+    "aws_vpc_dhcp_options",
+    "aws_vpc_dhcp_options_association"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 291,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_vpc",
+    "aws_vpc_dhcp_options",
+    "aws_vpc_dhcp_options_association"
+   ],
+   "n_nodes": 3,
+   "n_edges": 2
+  },
+  {
+   "task": 292,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_nat_gateway"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 293,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_nat_gateway"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 294,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_vpc",
+    "aws_vpc",
+    "aws_vpc_peering_connection"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 295,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0005,
+   "types": [
+    "aws_vpc",
+    "aws_vpc",
+    "aws_vpc_peering_connection"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 296,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_vpc",
+    "aws_vpc",
+    "aws_vpc_peering_connection"
+   ],
+   "n_nodes": 3,
+   "n_edges": 1
+  },
+  {
+   "task": 297,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_default_network_acl"
+   ],
+   "n_nodes": 1,
+   "n_edges": 0
+  },
+  {
+   "task": 298,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0004,
+   "types": [
+    "aws_network_acl",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  },
+  {
+   "task": 299,
+   "self_struct": 1.0,
+   "self_ged": 0.0,
+   "sec": 0.0006,
+   "types": [
+    "aws_network_acl",
+    "aws_vpc"
+   ],
+   "n_nodes": 2,
+   "n_edges": 1
+  }
+ ],
+ "families": [
+  "backup",
+  "chime",
+  "cloudfront",
+  "cloudwatch",
+  "codebuild",
+  "connect",
+  "dax",
+  "db",
+  "default",
+  "dlm",
+  "dynamodb",
+  "efs",
+  "egress",
+  "eks",
+  "elastic",
+  "elasticache",
+  "elasticsearch",
+  "elb",
+  "glacier",
+  "iam",
+  "instance",
+  "internet",
+  "kendra",
+  "kinesis",
+  "kinesisanalyticsv2",
+  "kms",
+  "lambda",
+  "lb",
+  "lex",
+  "lightsail",
+  "msk",
+  "mskconnect",
+  "nat",
+  "neptune",
+  "network",
+  "opensearch",
+  "opensearchserverless",
+  "rds",
+  "redshift",
+  "route",
+  "route53",
+  "s3",
+  "sagemaker",
+  "security",
+  "sns",
+  "subnet",
+  "vpc"
+ ],
+ "managed_types": [
+  "aws_backup_plan",
+  "aws_backup_selection",
+  "aws_backup_vault",
+  "aws_chime_voice_connector",
+  "aws_chime_voice_connector_group",
+  "aws_chime_voice_connector_logging",
+  "aws_chime_voice_connector_streaming",
+  "aws_cloudfront_distribution",
+  "aws_cloudfront_origin_access_control",
+  "aws_cloudwatch_composite_alarm",
+  "aws_cloudwatch_log_group",
+  "aws_cloudwatch_log_resource_policy",
+  "aws_cloudwatch_metric_alarm",
+  "aws_codebuild_project",
+  "aws_connect_bot_association",
+  "aws_connect_instance",
+  "aws_dax_cluster",
+  "aws_dax_parameter_group",
+  "aws_dax_subnet_group",
+  "aws_db_instance",
+  "aws_db_option_group",
+  "aws_db_snapshot",
+  "aws_db_subnet_group",
+  "aws_default_network_acl",
+  "aws_dlm_lifecycle_policy",
+  "aws_dynamodb_contributor_insights",
+  "aws_dynamodb_table",
+  "aws_dynamodb_table_item",
+  "aws_dynamodb_table_replica",
+  "aws_efs_backup_policy",
+  "aws_efs_file_system",
+  "aws_efs_file_system_policy",
+  "aws_efs_mount_target",
+  "aws_egress_only_internet_gateway",
+  "aws_eks_access_entry",
+  "aws_eks_access_policy_association",
+  "aws_eks_addon",
+  "aws_eks_cluster",
+  "aws_eks_fargate_profile",
+  "aws_eks_identity_provider_config",
+  "aws_eks_node_group",
+  "aws_eks_pod_identity_association",
+  "aws_elastic_beanstalk_application",
+  "aws_elastic_beanstalk_application_version",
+  "aws_elastic_beanstalk_configuration_template",
+  "aws_elastic_beanstalk_environment",
+  "aws_elasticache_cluster",
+  "aws_elasticache_user",
+  "aws_elasticache_user_group",
+  "aws_elasticache_user_group_association",
+  "aws_elasticsearch_domain",
+  "aws_elasticsearch_domain_policy",
+  "aws_elb",
+  "aws_glacier_vault",
+  "aws_glacier_vault_lock",
+  "aws_iam_group",
+  "aws_iam_group_membership",
+  "aws_iam_group_policy_attachment",
+  "aws_iam_instance_profile",
+  "aws_iam_policy",
+  "aws_iam_role",
+  "aws_iam_role_policy",
+  "aws_iam_role_policy_attachment",
+  "aws_iam_user",
+  "aws_iam_user_ssh_key",
+  "aws_iam_virtual_mfa_device",
+  "aws_instance",
+  "aws_internet_gateway",
+  "aws_kendra_data_source",
+  "aws_kendra_index",
+  "aws_kinesis_analytics_application",
+  "aws_kinesis_firehose_delivery_stream",
+  "aws_kinesis_stream",
+  "aws_kinesis_stream_consumer",
+  "aws_kinesis_video_stream",
+  "aws_kinesisanalyticsv2_application",
+  "aws_kms_key",
+  "aws_lambda_layer_version",
+  "aws_lb",
+  "aws_lb_listener",
+  "aws_lb_target_group",
+  "aws_lb_target_group_attachment",
+  "aws_lex_bot",
+  "aws_lex_intent",
+  "aws_lex_slot_type",
+  "aws_lightsail_bucket",
+  "aws_lightsail_bucket_resource_access",
+  "aws_lightsail_certificate",
+  "aws_lightsail_database",
+  "aws_lightsail_disk",
+  "aws_lightsail_disk_attachment",
+  "aws_lightsail_distribution",
+  "aws_lightsail_instance",
+  "aws_lightsail_static_ip",
+  "aws_lightsail_static_ip_attachment",
+  "aws_msk_cluster",
+  "aws_msk_serverless_cluster",
+  "aws_mskconnect_connector",
+  "aws_mskconnect_custom_plugin",
+  "aws_nat_gateway",
+  "aws_neptune_cluster",
+  "aws_neptune_cluster_instance",
+  "aws_neptune_cluster_parameter_group",
+  "aws_neptune_parameter_group",
+  "aws_neptune_subnet_group",
+  "aws_network_acl",
+  "aws_opensearch_domain",
+  "aws_opensearch_domain_policy",
+  "aws_opensearchserverless_collection",
+  "aws_opensearchserverless_security_policy",
+  "aws_rds_cluster",
+  "aws_redshift_cluster",
+  "aws_redshift_cluster_iam_roles",
+  "aws_redshift_endpoint_access",
+  "aws_redshift_endpoint_authorization",
+  "aws_redshift_event_subscription",
+  "aws_redshift_parameter_group",
+  "aws_redshift_resource_policy",
+  "aws_redshift_snapshot_schedule",
+  "aws_redshift_snapshot_schedule_association",
+  "aws_redshift_subnet_group",
+  "aws_redshift_usage_limit",
+  "aws_route53_health_check",
+  "aws_route53_query_log",
+  "aws_route53_record",
+  "aws_route53_traffic_policy",
+  "aws_route53_vpc_association_authorization",
+  "aws_route53_zone",
+  "aws_route53_zone_association",
+  "aws_route_table",
+  "aws_route_table_association",
+  "aws_s3_bucket",
+  "aws_s3_bucket_accelerate_configuration",
+  "aws_s3_bucket_acl",
+  "aws_s3_bucket_analytics_configuration",
+  "aws_s3_bucket_cors_configuration",
+  "aws_s3_bucket_intelligent_tiering_configuration",
+  "aws_s3_bucket_inventory",
+  "aws_s3_bucket_logging",
+  "aws_s3_bucket_notification",
+  "aws_s3_bucket_object",
+  "aws_s3_bucket_object_lock_configuration",
+  "aws_s3_bucket_ownership_controls",
+  "aws_s3_bucket_policy",
+  "aws_s3_bucket_public_access_block",
+  "aws_s3_bucket_request_payment_configuration",
+  "aws_s3_bucket_server_side_encryption_configuration",
+  "aws_s3_bucket_versioning",
+  "aws_s3_bucket_website_configuration",
+  "aws_s3_object",
+  "aws_sagemaker_domain",
+  "aws_sagemaker_user_profile",
+  "aws_security_group",
+  "aws_sns_topic",
+  "aws_subnet",
+  "aws_vpc",
+  "aws_vpc_dhcp_options",
+  "aws_vpc_dhcp_options_association",
+  "aws_vpc_peering_connection",
+  "aws_vpc_security_group_egress_rule",
+  "aws_vpc_security_group_ingress_rule",
+  "null_resource",
+  "random_id",
+  "random_password",
+  "random_string"
+ ]
+}

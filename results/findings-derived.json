@@ -1,0 +1,24 @@
+{
+ "source": "results/extension/outcomes.jsonl",
+ "n": 100,
+ "primary_d_sd": 0.148357,
+ "mde_80pct_at_n_with_observed_sd": 0.04154,
+ "mde_registered": 0.029,
+ "primary_signs": {
+  "positive": 57,
+  "negative": 39,
+  "zero": 4
+ },
+ "mean_f1": {
+  "anchor": 0.090646,
+  "entropy_rr": 0.098339,
+  "entropy_global": 0.086544,
+  "random": 0.09192,
+  "pool_mean": 0.065482,
+  "pool_best": 0.135274
+ },
+ "scorer_calls": 817,
+ "scorer_calls_ge_25s": 17,
+ "tasks_with_call_ge_25s": 11,
+ "slowest_call_s": 30.0
+}

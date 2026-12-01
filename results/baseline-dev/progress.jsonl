@@ -1,0 +1,20 @@
+{"task": 0, "step": "generate", "rc": 0, "seconds": 25.811}
+{"task": 30, "step": "generate", "rc": 0, "seconds": 26.614}
+{"task": 60, "step": "generate", "rc": 0, "seconds": 26.523}
+{"task": 90, "step": "generate", "rc": 0, "seconds": 20.681}
+{"task": 120, "step": "generate", "rc": 0, "seconds": 20.082}
+{"task": 150, "step": "generate", "rc": 0, "seconds": 24.016}
+{"task": 180, "step": "generate", "rc": 0, "seconds": 13.568}
+{"task": 210, "step": "generate", "rc": 0, "seconds": 26.637}
+{"task": 240, "step": "generate", "rc": 0, "seconds": 22.76}
+{"task": 270, "step": "generate", "rc": 0, "seconds": 11.971}
+{"task": 0, "step": "score", "pool_size": 5}
+{"task": 30, "step": "score", "pool_size": 10}
+{"task": 60, "step": "score", "pool_size": 5}
+{"task": 90, "step": "score", "pool_size": 9}
+{"task": 120, "step": "score", "pool_size": 8}
+{"task": 150, "step": "score", "pool_size": 7}
+{"task": 180, "step": "score", "pool_size": 7}
+{"task": 210, "step": "score", "pool_size": 7}
+{"task": 240, "step": "score", "pool_size": 6}
+{"task": 270, "step": "score", "pool_size": 5}

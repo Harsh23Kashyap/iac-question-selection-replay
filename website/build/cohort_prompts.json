@@ -1,0 +1,405 @@
+{
+ "source": "Ambig-IaC datasets/ambig-iac/<task>/prompt.txt at commit 25a5e29",
+ "prompts": {
+  "1": {
+   "text": "I need to make sure one of our internal name‑lookup setups can be used from more than one private network, and it should work even as we add or remove networks over time.",
+   "sha256": "61901353947ea9563718dee765dc05708d5feb5e60c5c5af46b3f79d7ca9ade1"
+  },
+  "3": {
+   "text": "Our main data store is too slow for people overseas, so I want to spread read traffic across a few copies in different parts of the world while keeping things reliable.",
+   "sha256": "cc6dde1ec0e8b296fc4c8d6d4bc1bf58defc4c7adce3389659faf11fa6482b05"
+  },
+  "4": {
+   "text": "I need a setup where people inside our company automatically connect to a different data store than outsiders, and everyone should be able to use simple, human‑friendly names to reach the right place without extra steps.",
+   "sha256": "b11e44823d3224624216b26961bd8f45fa1fda2d5e2b230d493d5a5b1c516910"
+  },
+  "5": {
+   "text": "I need to spread read traffic across a couple of copies of our main database so things stay fast and reliable, and I want to be able to nudge more users toward one copy than the other.",
+   "sha256": "95a0438df0fa575b4ff7d8ae45215b305e89a9831e244a36f54cf69dd4c2043d"
+  },
+  "15": {
+   "text": "I need a simple way to run my app in the cloud so it can grow as usage increases, without me having to manage the underlying servers.",
+   "sha256": "1eaea7ac651bbfe4735900c0c484781a0320d9393a33fcf81078918712e024ea"
+  },
+  "18": {
+   "text": "I need an automated way to run my build steps whenever my code changes, using a setup that can pull from my existing repo and run in a simple, lightweight environment.",
+   "sha256": "59fdb7bed40f8431b74b317cb899be3444c51b6ed87aa3047518ae9567538cf4"
+  },
+  "20": {
+   "text": "I need an automated build setup that pulls code from our repo, runs tasks in a controlled environment, and keeps the outputs and any reusable build data organized so things run quickly and reliably.",
+   "sha256": "4ec43062efc250492449917a82b22e47386eb48e37e50e9c0e46aec038946b4b"
+  },
+  "24": {
+   "text": "I need an automated setup that can take code from our repo, run whatever build steps we define, bundle the output somewhere durable, and also be able to run several builds at once without breaking our limits.",
+   "sha256": "c36a0c551296c8eadc4c157f939a67a5547e3b251a0ec38ec740a588d380f44a"
+  },
+  "25": {
+   "text": "I need an automated build setup that can pull code from more than one place, run with a few custom settings, and save its outputs in multiple locations, all while keeping things simple and secure.",
+   "sha256": "927891dcd5117b28042bccaaaeb84d42cf59485382602d499e781ef82b32ef9f"
+  },
+  "29": {
+   "text": "I need a simple conversational tool that can guide someone through placing a food order and wrap up with a friendly confirmation message once it has everything it needs.",
+   "sha256": "3b7826c5729637ee8322bdb24428f6f50c8081ce19f668e03278a0c483da8074"
+  },
+  "31": {
+   "text": "I want to set up a conversational helper that can walk people through ordering food, handle updates or cancellations, answer basic questions, and generally guide them through a few different actions, all while keeping things simple and reliable.",
+   "sha256": "b49ffb5947baf70a48222d8cc2772beb583dd34d6aed2eaec60199d230a41b89"
+  },
+  "33": {
+   "text": "I need a conversational tool that can take simple food orders and should only act on a request when it’s reasonably sure what the person meant, while still being easy for people to interact with.",
+   "sha256": "48237e3d5b17a7b4b9e5eee7705fbbaced49ed50bc52c15356f2b664f9ec9722"
+  },
+  "36": {
+   "text": "I need a simple setup that can watch a continuous flow of event data and run some lightweight processing on it in a reliable, low‑maintenance way.",
+   "sha256": "735fa5390845c08bc53fc36c9c17efd1a6114028abe02caab75cc432425ff2eb"
+  },
+  "41": {
+   "text": "We need a way to funnel a high volume of incoming event data into our search and analytics system in near real time, with some kind of fallback storage in case the main pipeline slows down.",
+   "sha256": "d37deed27572f1209cab4ec4e892e8438e803b5c152996be6aa28ce6081c0c1e"
+  },
+  "44": {
+   "text": "We need a way to collect a steady stream of app events, move them reliably into our search and analytics system, and keep everything running inside our private network for security.",
+   "sha256": "6a9092436cb48ab39591feb6f2b952d41df092900865af912bb893ba130342a0"
+  },
+  "50": {
+   "text": "I need a simple way to analyze streaming data as it comes in, nothing fancy, just enough to get something running quickly.",
+   "sha256": "d6ea4dbc33de4d1b9869acd2e5f232993dbf5cf7c001e32bc5e9b21f7d9dfd6e"
+  },
+  "52": {
+   "text": "I need to pull information from a site our system can’t reach directly, and it should grab the content automatically on a regular basis while going through our own network path for security.",
+   "sha256": "365e2d37f33d5fea4d85f9249cf482a2349197105f5d93c57de05503dc06f5c2"
+  },
+  "53": {
+   "text": "I need a system that can scan information from a site we point it to, but only pay attention to certain parts of it while ignoring others, and it should be easy to control what gets included or skipped.",
+   "sha256": "15c52d03e1d45363106c4b4c4c914ed06874003d495ef2e5e7dfa364c4dff894"
+  },
+  "56": {
+   "text": "I need our custom domain to be recognized and managed so we can start using it for our online services.",
+   "sha256": "492b6c445aea5d8b5eeedf2ee843a9ebe6d9c8f519d3da051f2ace835f1b2355"
+  },
+  "58": {
+   "text": "I need a way for systems inside our internal network to look up a specific service by a stable name, and it should only be reachable from within that network.",
+   "sha256": "96615ccbb17c55c76e0a04c7fa9c544b223b06f26a55f505270587c57709e2bd"
+  },
+  "59": {
+   "text": "I need a way to automatically flag when one of our machines is working too hard and have that status feed into whatever system is watching over our app’s overall well‑being, but it should err on the side of saying things are fine if there isn’t enough info.",
+   "sha256": "d690799d25ec13bf9619b6775a10490110ebab0af367fe50391beb31c7cb1ce0"
+  },
+  "61": {
+   "text": "I want a simple way to control how people reach our service through our domain, with room to change the routing logic later without much effort.",
+   "sha256": "88ab6e7c302e5a81d72ea928eafc1776b416d9d5ab5829bd6f8eac44faa028c2"
+  },
+  "66": {
+   "text": "I need to let a specific person see only a limited part of our app’s shared computing space, keeping their permissions tightly scoped to just one area.",
+   "sha256": "3f6e0c1beaad784661b2b80b8c21bdeea9be06ae0f56104a98e0643b42d95ec2"
+  },
+  "68": {
+   "text": "I want to run certain lightweight workloads without having to manage any underlying machines, and have them launch only within a specific part of our environment for security and cost control.",
+   "sha256": "0bf3abb9424f73928a1c229bcbe9ec49bc54a3a80e6571f1eb81393c43573511"
+  },
+  "69": {
+   "text": "I need a secure way for certain automated workloads in our compute platform to run with just the permissions they need, without giving them broader access than necessary.",
+   "sha256": "af0aa357e90a74fb4c036ed8a342339f3875b57b7e61c7474f56a4266532d6bf"
+  },
+  "70": {
+   "text": "I need to let an external authentication system securely verify who can access my container platform, and I want this to plug into the cluster’s built‑in access controls without adding too much complexity.",
+   "sha256": "ca91e409cffd2cfa984103fe878ee367595e86d370c7d3fcc07f173b3222e357"
+  },
+  "72": {
+   "text": "I need certain workloads in our container platform to be able to pull data from our storage system, but only with tightly scoped permissions, and tied to a specific app identity so everything stays secure and easy to manage.",
+   "sha256": "6d696f9aedde38f97d2e58f1b417e174fbfa78dcadf7e8e32287cf792b400822"
+  },
+  "75": {
+   "text": "I need a place to keep some files, but it has to block anyone coming from a certain network, and I want the access rules written down clearly so they’re easy to manage later.",
+   "sha256": "70b05f673d639b3cb66ed44a1d6fd5b9679984beeb7b149bd28178f6757ecb66"
+  },
+  "81": {
+   "text": "I need to place a new file into our cloud storage in a way that keeps things simple and lets me control where it goes.",
+   "sha256": "f90e309557c4726d58e7c672dcb56d474eadc2c46b089ffd3d73739fa7c63f9e"
+  },
+  "84": {
+   "text": "I need a super-fast, in-memory place to stash frequently used data so my app can handle bursts of traffic without slowing down.",
+   "sha256": "01e6fa927dc50b7f9c095e0ea2f1b659de384808ede7635fed6cbcaade225429"
+  },
+  "86": {
+   "text": "I need a way for certain parts of our system to interact with our fast in‑memory data layer, but only with tightly limited permissions for security.",
+   "sha256": "4163747f033cc13b55912874aa326cd9bf66ace0cec73a2372146a55fcae4a8a"
+  },
+  "91": {
+   "text": "I need a place to run analytics on our data without setting up a bunch of machines, and it should stay simple for now.",
+   "sha256": "8722ad17347c30491578054e703f95fd3228389258c58500ee53feda912e3e0e"
+  },
+  "103": {
+   "text": "I want to get better visibility into how my data store is being used so I can spot unusual activity or performance issues, and I’d like this to work without adding much operational overhead.",
+   "sha256": "b902e565c48ec40b4b04ffe94e7867a2ee2f22bdbdbd2a09b2741845bfc4200d"
+  },
+  "107": {
+   "text": "I need a way to speed up access to some frequently-used data so our app feels more responsive, but I want to keep the setup as small and simple as possible.",
+   "sha256": "74de79c49035064c334886fc46fda0552e3df067f8260f96465944ddfbc39748"
+  },
+  "109": {
+   "text": "I need a way to group together a couple of private network segments so a high‑speed caching layer can run in them reliably.",
+   "sha256": "17df01a8204791d6929438a1a3ed1a9b7f6093886b39b44a61a9614a8e659648"
+  },
+  "113": {
+   "text": "I need to automatically pull in the newest stable system image for our servers so they always start from an up‑to‑date baseline.",
+   "sha256": "a652654ee98145ea835479f255e8652d7fcbbea0de76af731aaa77fb3f143580"
+  },
+  "114": {
+   "text": "I need a way to speed up repeated data lookups so our main data store doesn’t get hammered under load.",
+   "sha256": "ffce7b618ba3041419a95aed06a9cf669be13ddd21fd7d598bf0ec628583f935"
+  },
+  "121": {
+   "text": "I need a dependable way to handle streams of messages for our apps, spread across multiple locations so it keeps working even if one area has issues.",
+   "sha256": "e2a1395c27948ac36f17dd7a270029272da443162901363f27f76a57ba76ab28"
+  },
+  "129": {
+   "text": "I need a reliable way for different parts of our system to exchange a high volume of messages in real time, and it should automatically scale without me having to manage any machines.",
+   "sha256": "706f1bfd18b127932cef57147da80966605f344fea6ecf26f53e9219b18b3fd6"
+  },
+  "130": {
+   "text": "I need a way to stream messages reliably at scale without having to manage any machines, and it should keep working even if part of the system goes down.",
+   "sha256": "f6dbbd5b05749e772210c10b18319c487c469b1cb37c84934bf76405cacbf0b3"
+  },
+  "131": {
+   "text": "I need a way to handle streams of messages reliably without having to manage any machines, and it should run in a region close to our users.",
+   "sha256": "7ed2f661b218c53d3815ac64ac5784247b5f559bd1b966342d620c0c5cc9ad2a"
+  },
+  "132": {
+   "text": "I need a way to handle a steady flow of real‑time messages, keep everything encrypted, and have the activity from this system sent to a few different places for visibility and backup, all while staying resilient across multiple locations.",
+   "sha256": "5f6cb72335152af6066743ed9491cd93a154e4e4fe1788de41346aa3928a591d"
+  },
+  "135": {
+   "text": "I need a reliable place to store our app’s data that can handle a lot of traffic, stay available if part of the system goes down, and keep regular backups without much manual work.",
+   "sha256": "9b325f2aa636dbe66fe5f413a99769c9341ae577a75b436a0c72362af1d05a4e"
+  },
+  "136": {
+   "text": "I need a reliable setup for our data so it stays available even if part of the system goes down, and each part should have plenty of room to store what it needs.",
+   "sha256": "7ff91188622698def33045359e276f7b0f78dbaf3726f06bda6f157c04782dd3"
+  },
+  "137": {
+   "text": "I need a reliable shared data store that can keep running even if part of the system goes down, and it should have enough room for our current workload.",
+   "sha256": "ac5ee9ed8503e3df73cc2ac9c2306c85bea6e61ca52c1382b332286293aa9012"
+  },
+  "140": {
+   "text": "I need our data store to stay fast and available for people across the country, even if one area has an outage.",
+   "sha256": "86ae6820f8614dbdbac7bb5311a18894d07f7f0eada7cb9321c6cbfc1bfd46c4"
+  },
+  "142": {
+   "text": "I need a place to store structured data that can handle a steady, predictable amount of traffic without slowing down.",
+   "sha256": "84d2fe787c605eb19c434be4eca03652956232c65d3546e8a12eee694dcbfb95"
+  },
+  "144": {
+   "text": "I need a way to fine‑tune how long cached data sticks around so our app can balance speed and freshness without getting too complex.",
+   "sha256": "1a44a41b52aa4b217f1c96b0a1e050d9a7057f7948ac531a8307d8a4cfd1f834"
+  },
+  "146": {
+   "text": "I need our data in this app to be recoverable if someone makes a bad update, so we should have a way to roll it back to an earlier state without much hassle.",
+   "sha256": "bb723c18f344b8f5b990d31ce053c4216e1cc48f1b7870dac806d425f9311cd5"
+  },
+  "147": {
+   "text": "I want my stored data to automatically clean itself up after a certain point so old entries don’t pile up, and I need to base that timing on a field I control.",
+   "sha256": "ec772c0e8672f4aae9916e755236b8f4e6a912743bb27dde2d2af104d58496ed"
+  },
+  "148": {
+   "text": "I need a place to store structured app data that protects everything at rest without me having to manage any of the encryption myself.",
+   "sha256": "6d4eda0587118c5ec5f03ed114c9c04fc5a7de8c50667fd1af2a842a6c8b50f7"
+  },
+  "152": {
+   "text": "I need a private network for our systems that can reach the outside world in a controlled, outbound‑only way, while keeping things simple and secure.",
+   "sha256": "558cebd816b824f7a4248cf4a7b2b6d9c72e402d62e89300bed838f60f9bb580"
+  },
+  "153": {
+   "text": "I need a place to run our systems with some parts reachable from the outside and other parts kept internal, while keeping the setup fairly lightweight.",
+   "sha256": "2b7a5e23f30b8396eb12d4f1c5ac901282dc020a9db4f18af8529bc51853eedf"
+  },
+  "155": {
+   "text": "I need two separate private network areas to be able to talk to each other directly so our internal systems can work together smoothly.",
+   "sha256": "fe4efb996e8c68e6b07c511a92807479d291c244a64f126392854aa92da703db"
+  },
+  "156": {
+   "text": "I need a private network for our systems where certain traffic is allowed to reach the outside world, and I want control over how that traffic leaves while keeping the setup fairly simple.",
+   "sha256": "d337bf4429e650dd3e1e0cb334edd50256241cdf6dc025263c0cd871b6fda92c"
+  },
+  "157": {
+   "text": "I need a small, isolated spot in the cloud for a basic machine to run in, and it should use a common, up‑to‑date system image while keeping the setup simple.",
+   "sha256": "bcac1e1558719f5ab62f1feffd120dda20a84b1fae0f82f6b2a47401729eae30"
+  },
+  "164": {
+   "text": "I need a setup that can handle outgoing calls through more than one path, with everything secured, and it should try one option before falling back to another.",
+   "sha256": "d1fd912e0f9d265acc9ed360e2b6d6af21b2c44f2bccb875ffb18b7f1e49a264"
+  },
+  "166": {
+   "text": "I need a way to handle voice traffic for our app, and I also want to capture just the performance-related stats so we can monitor call quality without collecting anything unnecessary.",
+   "sha256": "b72da0b964af46c2254c70ecb30f50375582a023c635f0cacad35b2d9defe27e"
+  },
+  "169": {
+   "text": "We need a way for our call system to securely handle live audio and also feed those conversations into a stream we can analyze in near‑real time.",
+   "sha256": "4b2521f3dddf74a4adb58920928f14cff27101e0211f56459e76a2a68901c4fe"
+  },
+  "173": {
+   "text": "I need our analytics data system to alert us whenever something important happens so we can keep an eye on its health without constantly checking it.",
+   "sha256": "a9fd0747f1d00e409902ab18830794cda5513f29fceb241faa5bece8c6aab39d"
+  },
+  "174": {
+   "text": "I need a managed analytics datastore for our internal reporting, with some custom tuning applied and a way to get notified whenever those settings change so we can keep an eye on things.",
+   "sha256": "6c8752b7ab8b1b88e8e02a683c227bc88cae8378319bb12cf70773c76b491152"
+  },
+  "175": {
+   "text": "I need a managed data warehouse for analytics that follows some custom behavioral rules, and I want to be notified whenever anything noteworthy happens with those rules so we can react quickly.",
+   "sha256": "9b7492f7bff5e82a43e4b390dbc2d9f33111af657145a1bdc22e44ff01c46443"
+  },
+  "183": {
+   "text": "I need a simple place online where I can keep the pictures my site will show, ideally something reliable that won’t cost too much.",
+   "sha256": "5ceacd47b29cdaca017345b9865d6a0c8ddfd0c588184f2942e2d010d5da0aa9"
+  },
+  "186": {
+   "text": "I want to track how people are using our stored files and send those insights to another place where we can review them, keeping the setup straightforward.",
+   "sha256": "86aa0cdbb30e3a16386fe73a14bcb68c6aec88e2b65d54f14302151f8601a855"
+  },
+  "187": {
+   "text": "I need a place to keep files long‑term, and it should automatically shift older stuff into cheaper storage without me having to manage it.",
+   "sha256": "436e86a632f846e165b85f7910620948789e4162411f4bb710dbd40a7a64d630"
+  },
+  "190": {
+   "text": "I need a place to store files, and whenever new log files show up there, I want something else in our system to get a quick heads‑up about it.",
+   "sha256": "39d43a84c02d2d7ce093054a627cec4daabece0f5130370a1dffe7f18070f09e"
+  },
+  "191": {
+   "text": "I need a place to store important files where they can’t be changed or removed until a certain period has passed, and I want the system to enforce that automatically for compliance reasons.",
+   "sha256": "f5cdf4a29eaac0166ede0d5250b9488c36d7df55180a471eb73ff2ef14487406"
+  },
+  "196": {
+   "text": "I need a simple way to put a basic site online using files I already have, and it should load a specific page first when someone visits.",
+   "sha256": "465e32f2c7d71c39e983045f540b161f25bd7c74457b72b40e58a69e6f61b074"
+  },
+  "200": {
+   "text": "I need a spot to keep some files where our team covers the costs, even when others download them.",
+   "sha256": "ef052aacb13d376e60e0574ce310000b47c57f2678ede50887fe0e69b27bfc1b"
+  },
+  "201": {
+   "text": "I need a place to store files where I can keep past revisions around in case we ever need to roll something back.",
+   "sha256": "3b107067fa542e97645418fe52aa56caf873292c113bdfbb332af51ff0d7ef3a"
+  },
+  "203": {
+   "text": "I want to keep track of activity in one storage area by having it write its history to another place, and I’d like all those history files grouped under a common label.",
+   "sha256": "771e002d4e7a4fb8c937bbd685e6144b8faeb98ecf849e1ab4c5d9b283a13622"
+  },
+  "205": {
+   "text": "I need a setup where students’ code from our class repository can be pulled down, run in a controlled environment, and have the results saved somewhere, and it should all work reliably without much manual involvement.",
+   "sha256": "616e3a819191e51bb381ab32a7b7b6ab33862744b20229cb26d314809b9f9a2e"
+  },
+  "206": {
+   "text": "I need a setup that can automatically pull students’ code from our class repository, run it in a controlled environment, and save whatever it produces, all while keeping the whole process lightweight and reliable.",
+   "sha256": "158aa8e6380f62ccebc9041a775b5562025cda2240a0b25157a7c676bf3c9b89"
+  },
+  "216": {
+   "text": "I need our video site to load quickly for people in many different countries, with the files stored in one place but delivered efficiently and tied to our own domain, while keeping things reasonably secure.",
+   "sha256": "a514520796e834bb04ebbf7eb71fad7f29bf09171a36f393b02ebaa48f5d5f47"
+  },
+  "217": {
+   "text": "I want to make some static site content load quickly for people in a few specific countries, serve it under our own domain, and still keep things simple and inexpensive to run.",
+   "sha256": "582ac8b5fbb44b92630d14c0c5594d6c7309b00edb065786d94d98990a84cf1a"
+  },
+  "222": {
+   "text": "I need a small test database that I can reach from anywhere, with its own login details generated for me, and it should keep a backup when I remove it.",
+   "sha256": "3a605e6062e4f3d0dbeffeef7bf222fb4c5f26361c0989ea16f49dcb79c7ad16"
+  },
+  "223": {
+   "text": "I need to enable some extra capabilities on our database so it can record important activity and keep the stored data protected, and I want this set up in a way that stays compatible with the specific database version we’re using.",
+   "sha256": "91abdb5dc95abd663619048acf43a1008c7d05e8117576763e8616aca706edd6"
+  },
+  "226": {
+   "text": "I just need a small, low‑cost server spun up with a simple startup script that installs a basic web page as soon as it comes online.",
+   "sha256": "141753b6bec86c69be8875636bccb55b7b0444388488cf2cda34f654ac58c25f"
+  },
+  "227": {
+   "text": "I need a small always‑on server for a simple app, and it should regularly back itself up without me having to manage anything.",
+   "sha256": "b4f2f653acbaff4a468b166adbb440a1e13e2f78e4ac7811332188295a8e5866"
+  },
+  "232": {
+   "text": "I need a small, easy-to-manage place to store relational data for an app, and it should be simple to run without much overhead.",
+   "sha256": "b8e5ab2505dcf7f5dff5c0dc5356f3878546a5ae05c1074a3adb9264387e96ea"
+  },
+  "235": {
+   "text": "I need a small managed data store for an app prototype, and if we ever delete it I want to make sure we can keep a last backup without much hassle.",
+   "sha256": "e1dd7e02a1d1f28b66e50de8c7dd02f42e4acbf5c0261dd9a40f5c04e7dcb262"
+  },
+  "238": {
+   "text": "I need a small virtual machine with some extra storage added to it so I can keep a bit more data on hand without making things too complex.",
+   "sha256": "6df3e1f0785661daf55c1ff9d1298200cdb6ade18cd6fa7c73caddfcffd196cd"
+  },
+  "243": {
+   "text": "I need a simple way to serve content quickly from a place where I store files, and it should handle a variety of request types without costing too much or getting overly complex.",
+   "sha256": "fc1bb46e8680f22b8435128945e224fa898fef9b4ddc0c8e2eaa7cde2c828d70"
+  },
+  "244": {
+   "text": "I want to make our small app load reliably and quickly from a single, steady address, and have a simple way to fan out traffic so users get decent performance without adding much complexity.",
+   "sha256": "ce2c291fad14b99705137c2ffcffee7ae785c40217beb62e9f0c2af584607cf2"
+  },
+  "253": {
+   "text": "I need a long‑term storage area for rarely used data, and I want to get a heads‑up whenever something I’ve asked to restore is finally ready, so we don’t have to keep checking manually.",
+   "sha256": "176599b12e3c0438abf6da0fe76a30df9640486b286c6d6ca7c2262d7ed7062d"
+  },
+  "265": {
+   "text": "I need to bring a data snapshot we’ve stored elsewhere back into a working database so the system can start from that state again.",
+   "sha256": "3609e42a3cc49d46b2d5727cab7657ae48cc1780fff0918f63834bfd03c730c8"
+  },
+  "268": {
+   "text": "I need a small, dependable data store set up, and I want its access details handled automatically in a secure way using our own encryption settings.",
+   "sha256": "575dad36904a721a138ee85a596ab913f91b60683e0629bbb031a9dc04512501"
+  },
+  "273": {
+   "text": "I need a shared place for my app to store files, and it should automatically keep safe copies without me having to manage that myself.",
+   "sha256": "e601b4d9d3fb613ee3db09a91076c380560c811331df0e0d385d0677c3263459"
+  },
+  "275": {
+   "text": "I need a private network for our systems that supports name lookups and can reach the outside world, and it should be isolated enough to meet stricter compliance needs.",
+   "sha256": "87758c8e2f2db3eb93bd47a6194d37d3a829e162c6a2b8f243ceb66a3f72a08e"
+  },
+  "278": {
+   "text": "I need an isolated network space for our systems that still lets them reach the outside world, and it should be set up in the place where most of our other stuff already runs.",
+   "sha256": "86e3c07690f543de156b72718535b1ade08a1138a45d9c2b71eb5044bfaf7451"
+  },
+  "282": {
+   "text": "I need a private environment for our data systems that works across multiple fault zones, can reach the public internet when needed, and lets our database services accept connections openly while keeping the setup straightforward.",
+   "sha256": "45d5b0e8040dc991a93b02920b9e0c27f61db4d2f8ae906e3679186f9ff559c2"
+  },
+  "283": {
+   "text": "I need a way for resources in one of our internal networks to reach the outside world using modern addressing, but without exposing them to unsolicited access, and it should be easy to keep track of.",
+   "sha256": "c5940fd7eb74d2a9aa9f3e2264d1852caaeefae7ded2b82da188c3fe28b2e7a5"
+  },
+  "284": {
+   "text": "I need a way for systems in our private network to reach outside services using modern addressing, but without opening them up to being contacted from the outside.",
+   "sha256": "0bad9d3b0a8ac85365b42915e29cb4c0fbc8448e9af0be25323869c583083623"
+  },
+  "285": {
+   "text": "I need our internal network to automatically point new machines to the name resolvers we prefer, and keep things organized with a simple tag for permissions.",
+   "sha256": "c066973e5fef6e152137a4b809eb9fea6f3d053ea783cf1cb35d51168d3e97ff"
+  },
+  "290": {
+   "text": "I need a private network for our systems where connected machines automatically pick up some custom naming and lookup settings, so everything works smoothly without manual setup.",
+   "sha256": "7abb6abf5f074d56ad42b5b6eaf4e94e5a85f40289c9f3dbc97323dfa917a537"
+  },
+  "293": {
+   "text": "I need a way for systems in a private part of our network to reach the outside world reliably without exposing themselves directly.",
+   "sha256": "320ca85ad1c85771c022e5587489fef13a58509d0b569324d510e01daa30a183"
+  },
+  "294": {
+   "text": "I need two separate private environments to talk to each other directly so that apps in each one can share data smoothly, and it should stay simple while keeping things organized for whoever manages it.",
+   "sha256": "70376b0ba05f377937488f9b8ade6a6f0cb3e610bb117afdc00f94aab45a09f8"
+  },
+  "295": {
+   "text": "I need two separate private networks to be able to talk to each other directly so systems in each one can work together without going over the public internet.",
+   "sha256": "04458aa5bb6bf680e1fec1bb656c3237affe9978b2a5711c88fc4fe896a1b1f7"
+  },
+  "296": {
+   "text": "I need two separate private networks to be able to talk to each other directly so systems on both sides can work together smoothly, and it should be kept simple and secure.",
+   "sha256": "d4814262bf474adbac980dd6bd238ece8bea586c9127cbbfd277b615ad5ee567"
+  },
+  "297": {
+   "text": "I need everything in this environment to communicate freely with anything else for now, just to keep things simple while we’re getting started.",
+   "sha256": "05e4d14ab10ad506372a2dabd7027f39b162d95683b11073091c89fbaf52f158"
+  }
+ }
+}

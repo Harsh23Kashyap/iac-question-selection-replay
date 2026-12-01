@@ -1,0 +1,68 @@
+{
+ "model": {
+  "repo": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "commit": "8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+  "license": "apache-2.0 (model card tag, as recorded in study-001's lock)",
+  "path": "cache/models/mlx-community/Qwen2.5-1.5B-Instruct-4bit/<commit>/",
+  "files": {
+   "added_tokens.json": {
+    "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+    "size": 605
+   },
+   "config.json": {
+    "sha256": "636d3e2a15e8914b8cf82b05cc2288a811f9bd93c3bf1afc00cab701a70b47c0",
+    "size": 784
+   },
+   "merges.txt": {
+    "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "size": 1671853
+   },
+   "model.safetensors": {
+    "sha256": "0979f33d1bc58afcf696d13f57977644e7b11a6f0eec3e631d8e9463d18c0717",
+    "size": 868628559
+   },
+   "model.safetensors.index.json": {
+    "sha256": "6b98634d5044f0e2ad45228a374f8445904e571f1082392d08a6ce54f5d517ca",
+    "size": 51569
+   },
+   "special_tokens_map.json": {
+    "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "size": 613
+   },
+   "tokenizer.json": {
+    "sha256": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+    "size": 7031673
+   },
+   "tokenizer_config.json": {
+    "sha256": "f7c61e32b7a17d19bf8e7037dcb74079a833e53ea9801f24008cac68458f03b7",
+    "size": 7308
+   },
+   "vocab.json": {
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "size": 2776833
+   }
+  }
+ },
+ "code": {
+  "repo": "https://github.com/agent4ops/ambig-iac",
+  "commit": "25a5e29326a48fc76dad5d613477d65bf9e52084",
+  "license": "MIT",
+  "files_used_sha256": {
+   "evaluate.py": "05e954d927d0a2e571c252f8b5962371e6ddf1dd7bde1a7af35409dc9bb7c5d0",
+   "src/spec_converter.py": "03dcfeedadf16d4459dc63be18c4ed6e3ea211b66b3b14aff0198145386217dd",
+   "src/utils/build_deps.py": "b39e1ef487f59ae56974da6e5e958f01b5316278286714565ee66941ba54db40",
+   "src/utils/utils.py": "3e81128af7caa77319d93596df9ab4f68c746a7c5cf34255b9610ea3fcf59753",
+   "src/spec_types.py": "da74b1ea13c3709fda29a78aa6d57f425bf401bc3a31e6a02d5624fdec59af03",
+   "src/datasets.py": "aa6158136db49172eae36b27665f0f6a5788b2ee5c2a057b63042536c7d70408",
+   "src/spec_generator.py": "01bdbbed7e2360ed3b64414201a272060b43a0f0cc3d46ff510e9fe54d591bf2",
+   "LICENSE": "1124d2f2d73a60c74294de467e4d454c250f62802b6f70c5b7ea20f864ce2c13"
+  }
+ },
+ "data": {
+  "path": "datasets/ambig-iac in the clone",
+  "tasks": 300,
+  "files_hashed": 600,
+  "digest_rule": "sha256 over lines '<task>/<file> <sha256>' for plan.json and prompt.txt, tasks 0..299",
+  "digest": "79d1443cbc106237c90830a5ab24f20506f1c1ff4e88bf78aa4b605b24934e90"
+ }
+}
