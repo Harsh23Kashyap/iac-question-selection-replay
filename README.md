@@ -4,6 +4,9 @@ An independent study of "Interactive Clarification for Cloud Infrastructure-as-C
 
 Built by Harsh Kashyap.
 
+Study site: https://harsh23kashyap.github.io/iac-question-selection-replay/
+Repository: https://github.com/Harsh23Kashyap/iac-question-selection-replay
+
 ## The question
 
 The paper's agent samples candidate Terraform specs for an ambiguous request, asks yes/no questions where the candidates disagree, prunes the pool after each answer and returns a surviving candidate. Its v2 rule ranks the disagreements by entropy. The v2 paper never compares its entropy ranking with random selection, and its released code chooses questions at random inside a 3:2:1 axis schedule.

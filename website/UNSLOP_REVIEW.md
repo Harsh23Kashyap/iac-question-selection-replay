@@ -1,5 +1,13 @@
 # Unslop review
 
+## Follow-up, 2026-12-30
+
+The existing visual direction still fits this study. The paired-difference comb and survivor staircase explain the 100-task comparison and one saved question trace. The local review kept those custom figures, the restrained graphite and blue palette, and the existing policy bench. It did not add generic animation or decorative chart cards.
+
+The project build now packages the checked-in projection without trying to regenerate missing private run inputs. A favicon and page-sharing metadata identify the study when its public link is pasted into a message. The root and site READMEs list the live site and repository. No research results or method statements were changed.
+
+Fresh screenshots and interaction evidence are in `qa/refresh-2026-12-30-review/`. Seventeen interaction and layout checks passed, with nine axe states reporting zero violations. Lighthouse results are in the same folder. VoiceOver and human usability testing were not run.
+
 Checklist: Unslop by Damir Sokolovsky (CC BY 4.0, commit 620163e), `SKILL.md` and `references/signs.md`. Screens judged as images from `qa/screenshots/` (desktop, dark, tablet at 200% text, phone at 250% text), cropped into `qa/review-crops/` for reading. Direction: `UI-SPEC.md` (procedural, exact, a little dry; a `terraform plan` review; signature: the survivor staircase).
 
 ## Audit of the first render (QA run at 14:24 IST, every check passing except three text-scaling checks)

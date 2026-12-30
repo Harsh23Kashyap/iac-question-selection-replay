@@ -1,0 +1,104 @@
+{
+  "createdAt": "2026-12-30T18:37:10.134Z",
+  "url": "http://127.0.0.1:4403/",
+  "checks": [
+    {
+      "name": "desktop result and custom study figure render",
+      "passed": true,
+      "detail": "width 1440"
+    },
+    {
+      "name": "keyboard skip link is the first focus stop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "first-screen link opens task 1 in the case bench",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "task selector updates the case card",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "next and previous move through tasks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "comparison selector changes policy and difference",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "question playback can step forward and back",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "question playback runs through the selected trace",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "policy disclosure expands",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "case-card export passes the saved-data checker",
+      "passed": true,
+      "detail": "export ok: task 3, entropy_rr minus random = -0.1235 Structure, matches website/dist/data.json"
+    },
+    {
+      "name": "390px phone has no page overflow and screenshot renders",
+      "passed": true,
+      "detail": "{\"body\":390,\"viewport\":390}"
+    },
+    {
+      "name": "phone at 250 percent text stays inside the viewport",
+      "passed": true,
+      "detail": "{\"body\":390,\"viewport\":390,\"height\":23355}"
+    },
+    {
+      "name": "768px tablet has no page overflow",
+      "passed": true,
+      "detail": "{\"body\":768,\"viewport\":768}"
+    },
+    {
+      "name": "tablet at 200 percent text stays inside the viewport",
+      "passed": true,
+      "detail": "{\"body\":768,\"viewport\":768,\"height\":12008}"
+    },
+    {
+      "name": "reduced motion keeps the case static",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "temporary data failure shows retry and recovers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "custom 404 has an explanatory heading",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "axeStates": [
+    "desktop default",
+    "task 3 selected",
+    "global entropy comparison",
+    "phone default",
+    "tablet default",
+    "dark scheme",
+    "reduced motion",
+    "retry recovered",
+    "404 page"
+  ],
+  "browserErrors": [],
+  "axeViolations": []
+}

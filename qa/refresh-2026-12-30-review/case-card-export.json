@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "data_sha256": "0f989faccb4edf7d756fe994d6251438fe99a35f80d66ed25cbf483e4f877ccd",
+ "claim_ids": [
+  "C3",
+  "C6"
+ ],
+ "exported_at": "2026-12-30T18:37:05.375Z",
+ "kind": "case card",
+ "task": 3,
+ "prompt": "Our main data store is too slow for people overseas, so I want to spread read traffic across a few copies in different parts of the world while keeping things reliable.",
+ "pool_size": 5,
+ "a": {
+  "policy": "entropy_rr",
+  "struct": 0.4,
+  "f1": 0.1154,
+  "asked": 4,
+  "selected": 1,
+  "trace": [
+   {
+    "axis": "resource",
+    "key": [
+     "aws_db_instance"
+    ],
+    "H": 0.7219,
+    "yes": true,
+    "alive": 4
+   },
+   {
+    "axis": "topology",
+    "key": [
+     "aws_db_instance",
+     "aws_db_instance"
+    ],
+    "H": 0.8113,
+    "yes": true,
+    "alive": 3
+   },
+   {
+    "axis": "attribute",
+    "key": [
+     "aws_db_instance",
+     "auto_minor_version_upgrade"
+    ],
+    "H": 1.585,
+    "yes": false,
+    "alive": 2
+   },
+   {
+    "axis": "resource",
+    "key": [
+     "aws_vpc_zone"
+    ],
+    "H": 1,
+    "yes": false,
+    "alive": 1
+   }
+  ]
+ },
+ "b": {
+  "policy": "random",
+  "struct": 0.5235,
+  "f1": 0.1231,
+  "asked": 3.55,
+  "selected": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   2,
+   0,
+   2,
+   2
+  ]
+ },
+ "difference_struct": -0.1235
+}
