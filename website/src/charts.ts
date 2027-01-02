@@ -48,7 +48,19 @@ export function staircase(c: Case, o: StairOpts): string {
   } else {
     parts.push(`<circle class="foot" cx="${now.end.x}" cy="${now.end.y}" r="5"/>`);
   }
-  return `<svg class="staircase" viewBox="0 0 ${W} ${H}" role="img" aria-label="${o.label}">${parts.join("")}</svg>`;
+  const revealed = o.a.trace.slice(0, step);
+  const latest = revealed.at(-1)?.alive ?? pool;
+  const questions = revealed.map(({ axis, alive }) =>
+    `<li>${axis[0].toUpperCase() + axis.slice(1)}: <strong>${alive}</strong> left</li>`
+  ).join("");
+  const comparison = o.b ? `<p>Global entropy structure: <strong>${fmt(o.b.struct)}</strong></p>` : "";
+  return `<svg class="staircase" viewBox="0 0 ${W} ${H}" role="img" aria-label="${o.label}">${parts.join("")}</svg>
+    <div class="phone-survivors">
+      <p>Started with <strong class="survivor-pool">${pool}</strong> candidates. <strong class="survivor-current">${latest}</strong> remain.</p>
+      ${revealed.length ? `<ol aria-label="Candidates remaining after each question">${questions}</ol>` : ""}
+      ${done ? `<p>Entropy rule structure: <strong>${fmt(o.a.struct)}</strong></p>` : ""}
+      ${comparison}
+    </div>`;
 }
 
 // Comb of paired differences: one tick per task, entropy rule minus random selection, sorted, on one zero rule.

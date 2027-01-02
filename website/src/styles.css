@@ -172,3 +172,17 @@ details > *:last-child { margin-bottom: 24px; }
 }
 
 @media (min-width: 64rem) { p, li, dd { hyphens: manual; } }
+
+.phone-survivors { display: none; }
+@media (max-width: 600px) {
+  .staircase text { display: none; }
+  .phone-survivors { display: block; font-size: 1rem; margin-block: .5rem; }
+  .phone-survivors p { margin: 0 0 .35rem; }
+  .phone-survivors ol {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: .3rem .85rem;
+    margin: .45rem 0;
+    padding-inline-start: 1.5rem;
+  }
+}
